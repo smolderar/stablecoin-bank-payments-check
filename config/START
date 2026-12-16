@@ -1,0 +1,2 @@
+Full runs enabled on 2026-12-16 at about 08:25 UTC, after three dry runs (data/dry/).
+The first full run is the first scheduled run after this commit (GitHub Actions, minute 17 of each hour). 24 runs, then the watch stops by itself.
