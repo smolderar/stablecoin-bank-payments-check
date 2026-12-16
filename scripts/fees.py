@@ -107,18 +107,29 @@ def evm_fees(name, cfg, prices, n=20, budget=150):
             b = nums[-1] - 1
         out["scan_window"] = [b + 1, head]
 
-    # 3) Blockscout list as an extra source of candidates (low-traffic chains)
+    # 3) Blockscout lists (coin and token transfers) as an extra source of candidates (low-traffic chains)
     if cfg.get("blockscout") and len(cand) + len(found_native) < n:
-        try:
-            r = http_json(cfg["blockscout"] + "/transactions?filter=validated")
-            for it in r.get("items", []):
-                h = it.get("hash")
-                if h and h not in seen and it.get("status") == "ok":
-                    seen.add(h)
-                    cand.append(h)
-            out["blockscout_used"] = True
-        except Exception as e:
-            out["errors"].append(f"blockscout: {str(e)[:160]}")
+        out["blockscout_types"] = {}
+        for typ in ("coin_transfer", "token_transfer"):
+            params = f"filter=validated&type={typ}"
+            for _page in range(4):
+                try:
+                    r = http_json(cfg["blockscout"] + "/transactions?" + params)
+                except Exception as e:
+                    out["errors"].append(f"blockscout {typ}: {str(e)[:160]}")
+                    break
+                for it in r.get("items", []):
+                    for tt in it.get("transaction_types") or it.get("tx_types") or []:
+                        out["blockscout_types"][tt] = out["blockscout_types"].get(tt, 0) + 1
+                    h = it.get("hash")
+                    if h and h not in seen and it.get("status") == "ok":
+                        seen.add(h)
+                        cand.append(h)
+                nxt = r.get("next_page_params")
+                if not nxt or len(cand) >= 6 * n:
+                    break
+                params = f"filter=validated&type={typ}&" + "&".join(f"{k}={v}" for k, v in nxt.items() if v is not None)
+        out["blockscout_used"] = True
 
     # 4) check each candidate: direct transfer, success, fee
     for h in found_native + cand:
@@ -176,7 +187,7 @@ def solana_fees(name, cfg, prices, n=20, budget=150):
         if s.get("err") is not None:
             continue
         try:
-            time.sleep(0.15)
+            time.sleep(0.35)
             tx = rpc.call("getTransaction", [s["signature"], {"encoding": "jsonParsed", "maxSupportedTransactionVersion": 0, "commitment": "finalized"}])
             if not tx or tx["meta"].get("err") is not None:
                 continue

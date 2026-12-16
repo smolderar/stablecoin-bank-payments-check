@@ -25,6 +25,9 @@ jobs:
           TESTNET_SENDER_KEY: ${{ secrets.TESTNET_SENDER_KEY }}
           MODE: ${{ github.event_name == 'schedule' && 'full' || 'dry' }}
         run: cd scripts && python run_all.py
+      - name: Digest
+        if: always()
+        run: cd scripts && python diag.py || true
       - name: Commit the raw data
         if: always()
         run: |
