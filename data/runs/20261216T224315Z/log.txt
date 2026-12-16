@@ -1,0 +1,26 @@
+run 20261216T224315Z mode=full seconds=948.7
+fees stellar: samples=20 errors=0 fatal=None
+fees ethereum: samples=20 errors=0 fatal=None
+fees tempo: samples=20 errors=0 fatal=None
+fees rayls: samples=1 errors=0 fatal=None
+fees solana: samples=0 errors=0 fatal=None
+fees base: samples=20 errors=0 fatal=None
+fees arc: samples=20 errors=0 fatal=None
+watch ethereum: polls=300 errors=0 fatal=None
+watch base: polls=450 errors=0 fatal=None
+watch rayls: polls=900 errors=0 fatal=None
+watch arc: polls=900 errors=0 fatal=None
+watch solana: polls=900 errors=0 fatal=None
+watch stellar: polls=900 errors=0 fatal=None
+watch tempo: polls=899 errors=0 fatal=None
+send arc_testnet: tx=0x0a0cffccc660465c58f4628b6a016f133ed8729a2dab4eb806393d1ec8603127 receipt_ms=619 finalized_ms=1067 skipped=None error=None
+send rayls_testnet: tx=0xfca6dbe512a1670c69531a03cfed987867763da13d61872c64c0ec9f05a1276b receipt_ms=2015 finalized_ms=2176 skipped=None error=None
+send sepolia: tx=0x83612a8d60f39f170cebd98c894f62c06c37bfef9bcd28288ba416b4baceccb2 receipt_ms=7996 finalized_ms=862560 skipped=None error=None
+send base_sepolia: tx=0xcf7b2f2bbfd7ce7f1332e5d6d2451a8d4b885b382051bc746de38ab1ef4838ed receipt_ms=343 finalized_ms=947247 skipped=None error=None
+controls solana: fatal=None errors=0
+controls stellar: fatal=None errors=0
+controls ethereum: fatal=None errors=0
+controls arc: fatal=None errors=0
+controls base: fatal=None errors=0
+controls rayls: fatal=None errors=0
+controls tempo: fatal=None errors=0
