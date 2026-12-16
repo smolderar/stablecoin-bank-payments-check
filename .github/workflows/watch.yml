@@ -34,7 +34,8 @@ jobs:
             if [ "$i" -gt 1 ]; then WAIT=$(( T0 + (i - 1) * 3600 - $(date +%s) )); if [ "$WAIT" -gt 0 ]; then sleep "$WAIT"; fi; fi
             (cd scripts && MODE=$MODE python run_all.py) || echo "run $i failed"
             (cd scripts && python diag.py) || true
-            git add data
+            if [ "$MODE" = full ]; then (cd scripts && python check.py > /dev/null) || echo "check failed"; fi
+            git add data; if [ -d results ]; then git add results; fi
             git commit -m "Data: $MODE run ${GITHUB_RUN_ID}-$i" || true
             for k in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
           done
