@@ -1,0 +1,35 @@
+{
+ "mainnet": {
+  "ethereum": {"type": "evm", "rpc": ["https://ethereum-rpc.publicnode.com", "https://eth.llamarpc.com"], "poll": 3, "tags": ["latest", "safe", "finalized"],
+   "fee_unit": "ETH", "tokens": {"USDC": ["0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48", 6]}, "log_range": 20, "scan_blocks": 0,
+   "proxy_slots": ["0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3", "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc"]},
+  "base": {"type": "evm", "rpc": ["https://mainnet.base.org", "https://base-rpc.publicnode.com"], "poll": 2, "tags": ["latest", "safe", "finalized"],
+   "fee_unit": "ETH", "tokens": {"USDC": ["0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", 6]}, "log_range": 30, "scan_blocks": 0,
+   "proxy_slots": ["0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3", "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc"]},
+  "arc": {"type": "evm", "rpc": ["https://rpc.mainnet.arc.io"], "poll": 1, "tags": ["latest", "finalized"],
+   "fee_unit": "USD18", "native_transfers": true, "tokens": {"USDC": ["0x3600000000000000000000000000000000000000", 6]}, "log_range": 2000, "scan_blocks": 400,
+   "proxy_slots": ["0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc"]},
+  "tempo": {"type": "evm", "rpc": ["https://rpc.tempo.xyz"], "poll": 1, "tags": ["latest", "finalized"],
+   "fee_unit": "USD18", "tip20_prefix": "0x20c0", "tokens": {"pathUSD": ["0x20c0000000000000000000000000000000000000", 6]}, "log_range": 2000, "scan_blocks": 0,
+   "proxy_slots": []},
+  "rayls": {"type": "evm", "rpc": ["https://mainnet-rpc.rayls.com/"], "poll": 1, "tags": ["latest", "finalized"],
+   "fee_unit": "USD18", "native_transfers": true, "tokens": {"USDr": ["0x0000000000000000000000000000000000000400", 18], "USDC.e": ["0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001", 6]},
+   "log_range": 20000, "scan_blocks": 1500, "blockscout": "https://explorer.rayls.com/api/v2",
+   "proxy_slots": ["0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc"]},
+  "solana": {"type": "solana", "rpc": ["https://api.mainnet-beta.solana.com", "https://solana-rpc.publicnode.com"], "poll": 1,
+   "fee_unit": "SOL", "usdc_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"},
+  "stellar": {"type": "stellar", "horizon": "https://horizon.stellar.org", "poll": 1,
+   "fee_unit": "XLM", "usdc_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"}
+ },
+ "testnet": {
+  "sender": "0xec37113Ab9d56267CD2Eca1A0b3929CBb012fB83",
+  "receiver": "0x8aC95C63a29E62d101d3dd117A3a603fCFc9db84",
+  "allowed_chain_ids": [7295799, 5042002, 11155111, 84532],
+  "chains": {
+   "rayls_testnet": {"chain_id": 7295799, "rpc": ["https://testnet-rpc.rayls.com/"], "kind": "native", "amount": 10000000000000000, "label": "0.01 USDr", "final_timeout": 180},
+   "arc_testnet": {"chain_id": 5042002, "rpc": ["https://rpc.testnet.arc.io"], "kind": "native", "amount": 10000000000000000, "label": "0.01 USDC", "final_timeout": 180, "min_max_fee": 20000000000},
+   "sepolia": {"chain_id": 11155111, "rpc": ["https://ethereum-sepolia-rpc.publicnode.com", "https://sepolia.drpc.org"], "kind": "erc20", "token": "0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238", "amount": 10000, "label": "0.01 USDC", "final_timeout": 1500},
+   "base_sepolia": {"chain_id": 84532, "rpc": ["https://sepolia.base.org", "https://base-sepolia-rpc.publicnode.com"], "kind": "erc20", "token": "0x036CbD53842c5426634e7929541eC2318f3dCF7e", "amount": 10000, "label": "0.01 USDC", "final_timeout": 2100}
+  }
+ }
+}

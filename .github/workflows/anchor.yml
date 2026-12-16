@@ -1,0 +1,31 @@
+name: anchor plan
+on:
+  push:
+    branches: [main]
+    paths: ["PLAN.md"]
+permissions:
+  contents: write
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+jobs:
+  anchor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install eth-account==0.14.0
+      - name: Write the PLAN.md hash to the Rayls testnet
+        env:
+          TESTNET_SENDER_KEY: ${{ secrets.TESTNET_SENDER_KEY }}
+        run: cd scripts && python anchor.py
+      - name: Commit the anchor record
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add anchor
+          git commit -m "Anchor PLAN.md hash on Rayls testnet" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
