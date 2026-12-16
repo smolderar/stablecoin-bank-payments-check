@@ -1,0 +1,2884 @@
+{
+ "tempo": {
+  "chain": "tempo",
+  "t": 1797421475.611,
+  "samples": [
+   {
+    "tx": "0x59e0074ca7ffdfe7289454b5db388658301da6bed184d338e313cf6ac6db0422",
+    "block": 54121780,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 9980000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0x7b1d75eaa1c25502455c6bfddeb2d35030b64e62bf31cf5253a9a3731045e4f1",
+    "block": 54121773,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 55530,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 3.3318e-05,
+    "fee_unit": "USD",
+    "fee_usd": 3.3318e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 100000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x9437fc8e49b9a8a9674c8527ac1ec61ac412acf7"
+   },
+   {
+    "tx": "0xcdbd5b1080f707b3e1aca02febad456f9abbed7b18b496755a6495fde714c475",
+    "block": 54121769,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 3500000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0xc29e77dc78267ffee752364be8b5397150cbff55286800f20768e3b713e6c1e1",
+    "block": 54121768,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 9140000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0x3a410fd9e3b56bbb8da129940ce62dca9e29b6bf351e0f3de4860178672e4922",
+    "block": 54121767,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 6040000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0x236b3899d7fa9d3be6a18df2aeab494a953ec77723a015a7df6a19a5f29b31d9",
+    "block": 54121765,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 4720000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0x9035c01a398334f7936132d76dc7bc3f1ed796ba10d2563b9b2d6aa3152ea3cf",
+    "block": 54121764,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 4500000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0x05ff74a81ea1883ec46563dccc8317d77b29470bd5a9687bd7f832545b102e6b",
+    "block": 54121764,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 46683,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.80098e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.80098e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1000,
+    "feeToken": "0x20c000000000000000000000b9537d11c60e8b50",
+    "feePayer": "0x68d38b19e875cdd3c4e8f8cec3d454eab2186219"
+   },
+   {
+    "tx": "0x3a41cf3a90c23a11bf2b24ba05615d495eb122a9748c06f3c7a6665f5be092a9",
+    "block": 54121762,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c0000000000000000000000000000000000000",
+    "gas_used": 42918,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.57508e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.57508e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0xf3a8620ce3942f432344ab0645a650730c2c19c0"
+   },
+   {
+    "tx": "0xdcb47ae67376a4d926349cecfe02dbdc15407d869fb2c9daf0bf7af5a8e8dcdb",
+    "block": 54121761,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 8460000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0x4389d4c37f6361cada8aec16c7e1f3328ca53578bd032edd97f92e0637594a76",
+    "block": 54121755,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 6090000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0x82467b140476e01bf992eec061d243cbbea2aeff46332cd22377d772190501c0",
+    "block": 54121751,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 33683,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.02098e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.02098e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 10000,
+    "feeToken": "0x20c000000000000000000000b9537d11c60e8b50",
+    "feePayer": "0x00572b71ff076e3ca723488fa29ec5f85ec6c34a"
+   },
+   {
+    "tx": "0x7fc096844ba386f7c5931914cd4bf7e2ccaa2ee8d9539beb894913ec0ea4e0e4",
+    "block": 54121750,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39954,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39724e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39724e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 99860000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0xd51ea772007f667ce206a4dca3be9b54f8a7a95e1ffea75f77e163932fd100e1",
+    "block": 54121736,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 46683,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.80098e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.80098e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1000,
+    "feeToken": "0x20c000000000000000000000b9537d11c60e8b50",
+    "feePayer": "0x68d38b19e875cdd3c4e8f8cec3d454eab2186219"
+   },
+   {
+    "tx": "0xa04f9cc7ca03a2c6c90fc0164b4e8e72ad64c535a5f82e90af9468230501a663",
+    "block": 54121730,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 33683,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.02098e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.02098e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 10000,
+    "feeToken": "0x20c000000000000000000000b9537d11c60e8b50",
+    "feePayer": "0x76d5d847b2df928a842b47794a7943c3dfc434a1"
+   },
+   {
+    "tx": "0xe01e318f187f430bfd5bef61e29a7530056f7cc3ba7ba61ae045d494e0babeda",
+    "block": 54121729,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x20c0000000000000000000006a37da5c996874be",
+    "gas_used": 34084,
+    "effective_gas_price": 1600000000,
+    "l1_fee": 0,
+    "fee_native": 5.45344e-05,
+    "fee_unit": "USD",
+    "fee_usd": 5.45344e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 479401,
+    "feeToken": "0x20c0000000000000000000006a37da5c996874be",
+    "feePayer": "0xf70da97812cb96acdf810712aa562db8dfa3dbef"
+   },
+   {
+    "tx": "0xdd514ece39ed512bca04d40344512738cdaf2421e92a8f49ccec970a97871bf2",
+    "block": 54121727,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 46683,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.80098e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.80098e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1000,
+    "feeToken": "0x20c000000000000000000000b9537d11c60e8b50",
+    "feePayer": "0x68d38b19e875cdd3c4e8f8cec3d454eab2186219"
+   },
+   {
+    "tx": "0x02829fb4e33799724f4c3dddbe13549a13c50a72a230a38119bc22fd1dc7d2cc",
+    "block": 54121724,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1060000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0x23465f4514d989f76d95db36185f41f92b38bbe2f451f8990dd773cfd30bfd0a",
+    "block": 54121721,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 39942,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.39652e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.39652e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 14180000,
+    "feeToken": "0x20c0000000000000000000000000000000000000",
+    "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+   },
+   {
+    "tx": "0x7f441366ec70ffa040cef1ad3aee2dd70edf228eaa5c0eec541bb6992c786333",
+    "block": 54121720,
+    "type": "0x76",
+    "kind": "token_transfer",
+    "token": "0x20c000000000000000000000b9537d11c60e8b50",
+    "gas_used": 46683,
+    "effective_gas_price": 600000000,
+    "l1_fee": 0,
+    "fee_native": 2.80098e-05,
+    "fee_unit": "USD",
+    "fee_usd": 2.80098e-05,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1000,
+    "feeToken": "0x20c000000000000000000000b9537d11c60e8b50",
+    "feePayer": "0x68d38b19e875cdd3c4e8f8cec3d454eab2186219"
+   }
+  ],
+  "errors": [],
+  "raw_examples": [
+   {
+    "tx": {
+     "type": "0x76",
+     "chainId": "0x1079",
+     "feeToken": "0x20c0000000000000000000000000000000000000",
+     "maxPriorityFeePerGas": "0x0",
+     "maxFeePerGas": "0x23c34600",
+     "gas": "0x13af0",
+     "calls": [
+      {
+       "to": "0x20c000000000000000000000b9537d11c60e8b50",
+       "value": "0x0",
+       "input": "0xa9059cbb000000000000000000000000306cf24f98fa425b41c3aec2ee369e51cd1770180000000000000000000000000000000000000000000000000000000000984860",
+       "data": null
+      }
+     ],
+     "accessList": [],
+     "nonceKey": "0x0",
+     "nonce": "0x67c1a",
+     "feePayerSignature": null,
+     "validBefore": null,
+     "validAfter": null,
+     "keyAuthorization": null,
+     "aaAuthorizationList": [],
+     "signature": {
+      "type": "secp256k1",
+      "r": "0xaf388d7240ea4d05e6590954b4c2a8fe4b7ae853be44afd26800455cdc8685df",
+      "s": "0x7efe14422fb2ea2f0ba2c0ad9174c96fa24e6aa69374ec07d8b1a6428327e6e1",
+      "yParity": "0x1",
+      "v": "0x1"
+     },
+     "hash": "0x59e0074ca7ffdfe7289454b5db388658301da6bed184d338e313cf6ac6db0422",
+     "blockHash": "0x0fef148ae2507a6b9be04fc816398bbcfc930b94aad78fafd9f90653ff9dbc2a",
+     "blockNumber": "0x339d534",
+     "transactionIndex": "0x0",
+     "from": "0x55da623ac848d6d53f2fc87debd8829994d3019b",
+     "gasPrice": "0x23c34600",
+     "blockTimestamp": "0x6b22799f"
+    },
+    "receipt": {
+     "type": "0x76",
+     "status": "0x1",
+     "cumulativeGasUsed": "0x9c06",
+     "logs": [
+      {
+       "address": "0x20c000000000000000000000b9537d11c60e8b50",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x00000000000000000000000055da623ac848d6d53f2fc87debd8829994d3019b",
+        "0x000000000000000000000000306cf24f98fa425b41c3aec2ee369e51cd177018"
+       ],
+       "data": "0x0000000000000000000000000000000000000000000000000000000000984860",
+       "blockHash": "0x0fef148ae2507a6b9be04fc816398bbcfc930b94aad78fafd9f90653ff9dbc2a",
+       "blockNumber": "0x339d534",
+       "blockTimestamp": "0x6b22799f",
+       "transactionHash": "0x59e0074ca7ffdfe7289454b5db388658301da6bed184d338e313cf6ac6db0422",
+       "transactionIndex": "0x0",
+       "logIndex": "0x0",
+       "removed": false
+      },
+      {
+       "address": "0x20c0000000000000000000000000000000000000",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x00000000000000000000000055da623ac848d6d53f2fc87debd8829994d3019b",
+        "0x000000000000000000000000feec000000000000000000000000000000000000"
+       ],
+       "data": "0x0000000000000000000000000000000000000000000000000000000000000018",
+       "blockHash": "0x0fef148ae2507a6b9be04fc816398bbcfc930b94aad78fafd9f90653ff9dbc2a",
+       "blockNumber": "0x339d534",
+       "blockTimestamp": "0x6b22799f",
+       "transactionHash": "0x59e0074ca7ffdfe7289454b5db388658301da6bed184d338e313cf6ac6db0422",
+       "transactionIndex": "0x0",
+       "logIndex": "0x1",
+       "removed": false
+      }
+     ],
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000004000000000000000000000000000100000000000000000000000000000004000000000004000000000000000028000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000020000004000000800000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000002000000000000000000040008000000000000000000000000000000000000000000000000800000004400000000000000000000000000000000000000",
+     "transactionHash": "0x59e0074ca7ffdfe7289454b5db388658301da6bed184d338e313cf6ac6db0422",
+     "transactionIndex": "0x0",
+     "blockHash": "0x0fef148ae2507a6b9be04fc816398bbcfc930b94aad78fafd9f90653ff9dbc2a",
+     "blockNumber": "0x339d534",
+     "gasUsed": "0x9c06",
+     "effectiveGasPrice": "0x23c34600",
+     "from": "0x55da623ac848d6d53f2fc87debd8829994d3019b",
+     "to": "0x20c000000000000000000000b9537d11c60e8b50",
+     "contractAddress": null,
+     "feeToken": "0x20c0000000000000000000000000000000000000",
+     "feePayer": "0x55da623ac848d6d53f2fc87debd8829994d3019b"
+    }
+   },
+   {
+    "tx": {
+     "type": "0x76",
+     "chainId": "0x1079",
+     "feeToken": "0x20c0000000000000000000000000000000000000",
+     "maxPriorityFeePerGas": "0x0",
+     "maxFeePerGas": "0x47868c00",
+     "gas": "0xcb4fc",
+     "calls": [
+      {
+       "to": "0x20c000000000000000000000b9537d11c60e8b50",
+       "value": "0x0",
+       "input": "0xa9059cbb0000000000000000000000004c2c0f0bb2631b02ac9299c59690914ee7a200b800000000000000000000000000000000000000000000000000000000000186a0",
+       "data": null
+      }
+     ],
+     "accessList": [],
+     "nonceKey": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+     "nonce": "0xfb320c9470ed8",
+     "feePayerSignature": {
+      "r": "0xd2bb767df2f2fe21c0e791784caad5f9d4741f158fac89c8480340795350dbdb",
+      "s": "0x11b8b34eadbe1e9f60b0caa44ab9fca3502d9b7c84f5dead4baabede829f6201",
+      "yParity": "0x1",
+      "v": "0x1"
+     },
+     "validBefore": "0x6b2279d6",
+     "validAfter": null,
+     "keyAuthorization": null,
+     "aaAuthorizationList": [],
+     "signature": {
+      "type": "secp256k1",
+      "r": "0xf0c66e1bfa19a649ca26cb63b2cc7ce77b761c55dbbb59d81c6ee4a315f5c939",
+      "s": "0x3f1c4ff067ceaa50b87f62a28cb8da46eb179695107379f4e0dc9a94e3ac6d4",
+      "yParity": "0x0",
+      "v": "0x0"
+     },
+     "hash": "0x7b1d75eaa1c25502455c6bfddeb2d35030b64e62bf31cf5253a9a3731045e4f1",
+     "blockHash": "0x2d582564e20feef164c4023465f33a9889c09900693e0658bb57f0b4fe72188e",
+     "blockNumber": "0x339d52d",
+     "transactionIndex": "0x0",
+     "from": "0x5ac8ed1fd4b5d89179c347536c6480d53b2a5abd",
+     "gasPrice": "0x23c34600",
+     "blockTimestamp": "0x6b22799b"
+    },
+    "receipt": {
+     "type": "0x76",
+     "status": "0x1",
+     "cumulativeGasUsed": "0xd8ea",
+     "logs": [
+      {
+       "address": "0x20c000000000000000000000b9537d11c60e8b50",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x0000000000000000000000005ac8ed1fd4b5d89179c347536c6480d53b2a5abd",
+        "0x0000000000000000000000004c2c0f0bb2631b02ac9299c59690914ee7a200b8"
+       ],
+       "data": "0x00000000000000000000000000000000000000000000000000000000000186a0",
+       "blockHash": "0x2d582564e20feef164c4023465f33a9889c09900693e0658bb57f0b4fe72188e",
+       "blockNumber": "0x339d52d",
+       "blockTimestamp": "0x6b22799b",
+       "transactionHash": "0x7b1d75eaa1c25502455c6bfddeb2d35030b64e62bf31cf5253a9a3731045e4f1",
+       "transactionIndex": "0x0",
+       "logIndex": "0x0",
+       "removed": false
+      },
+      {
+       "address": "0x20c0000000000000000000000000000000000000",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x0000000000000000000000009437fc8e49b9a8a9674c8527ac1ec61ac412acf7",
+        "0x000000000000000000000000feec000000000000000000000000000000000000"
+       ],
+       "data": "0x0000000000000000000000000000000000000000000000000000000000000022",
+       "blockHash": "0x2d582564e20feef164c4023465f33a9889c09900693e0658bb57f0b4fe72188e",
+       "blockNumber": "0x339d52d",
+       "blockTimestamp": "0x6b22799b",
+       "transactionHash": "0x7b1d75eaa1c25502455c6bfddeb2d35030b64e62bf31cf5253a9a3731045e4f1",
+       "transactionIndex": "0x0",
+       "logIndex": "0x1",
+       "removed": false
+      }
+     ],
+     "logsBloom": "0x00000000000000200000000000000000000000000000000800000000000000000000000000000000000000000100000000000000000000000000000000000000000004000000000000000008000000000000000000000000004000000400000000000000000000000000080000000000000000000000000000000010000000000000000000000000000000000020000004000000800000000000000000000000000020000080000000000000000000000000000000000000000000000000000004000082000000000000000000040000000000000000000000000000000000000000000000000000000000001400000000000000000000000000002000000000",
+     "transactionHash": "0x7b1d75eaa1c25502455c6bfddeb2d35030b64e62bf31cf5253a9a3731045e4f1",
+     "transactionIndex": "0x0",
+     "blockHash": "0x2d582564e20feef164c4023465f33a9889c09900693e0658bb57f0b4fe72188e",
+     "blockNumber": "0x339d52d",
+     "gasUsed": "0xd8ea",
+     "effectiveGasPrice": "0x23c34600",
+     "from": "0x5ac8ed1fd4b5d89179c347536c6480d53b2a5abd",
+     "to": "0x20c000000000000000000000b9537d11c60e8b50",
+     "contractAddress": null,
+     "feeToken": "0x20c0000000000000000000000000000000000000",
+     "feePayer": "0x9437fc8e49b9a8a9674c8527ac1ec61ac412acf7"
+    }
+   }
+  ],
+  "tx_types": {
+   "0x76": 28,
+   "0x2": 1,
+   "0x0": 1
+  },
+  "head_block": 54121786,
+  "log_window": [
+   54121287,
+   54121786
+  ],
+  "candidates": 245,
+  "rpc_calls": 52,
+  "rpc_failures": 0
+ },
+ "stellar": {
+  "chain": "stellar",
+  "t": 1797421475.616,
+  "samples": [
+   {
+    "tx": "5e414d5ff561816c772f72da449accb6f5f3f952fde99f2df48cacbb63cbe10b",
+    "ledger": 66026032,
+    "kind": "payment",
+    "operation_count": 3,
+    "fee_stroops": 300,
+    "fee_native": 3e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 3.459405e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "0.5000000"
+   },
+   {
+    "tx": "a033523c3e83baf570b6b0f1e699576e8e1b177346f3671d82abfc892a6fde4a",
+    "ledger": 66026032,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 100,
+    "fee_native": 1e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 1.1531350000000001e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "13.8800000"
+   },
+   {
+    "tx": "453daa31430f21dd679b66905a7ddb66bf6a4285e1fbc2f03be13041f678572e",
+    "ledger": 66026032,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 200,
+    "fee_native": 2e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 2.3062700000000003e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "266.3800000"
+   },
+   {
+    "tx": "432742e5f30c1a412894df4bcb234df788e4ff757be8fef2ea641cb7c8ac7f28",
+    "ledger": 66026032,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 200,
+    "fee_native": 2e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 2.3062700000000003e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "101.6100000"
+   },
+   {
+    "tx": "f71218285b041b6166ee55d322da7a6466f05dd3386bcf2f6fde845d12736f16",
+    "ledger": 66026032,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 200,
+    "fee_native": 2e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 2.3062700000000003e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "263.7100000"
+   },
+   {
+    "tx": "91b71e6a6d3f517a0ff55c86742777afcadc7a7bd7c2321cdd5a83a05c7c7811",
+    "ledger": 66026031,
+    "kind": "payment",
+    "operation_count": 3,
+    "fee_stroops": 300,
+    "fee_native": 3e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 3.459405e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "0.5000000"
+   },
+   {
+    "tx": "08a22a03e59ccc2c413ccad40d11432bd68e1ea7f080542c76c95d0b1469e64f",
+    "ledger": 66026031,
+    "kind": "payment",
+    "operation_count": 2,
+    "fee_stroops": 300,
+    "fee_native": 3e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 3.459405e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "11.3400000"
+   },
+   {
+    "tx": "016ccadcf2f1672d03157143ec826e4afa8f15590ea1bfb8d2007deed4256b6e",
+    "ledger": 66026031,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 200,
+    "fee_native": 2e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 2.3062700000000003e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "19.3800000"
+   },
+   {
+    "tx": "11025bca0bbd2606edf89142ec834a9b72cc1071c8ea84b3b0df8a3045768601",
+    "ledger": 66026031,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 100,
+    "fee_native": 1e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 1.1531350000000001e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "5.2100000"
+   },
+   {
+    "tx": "c5adb083d7b105410ffd74d5561e4e19c74e0abd16c5142307262fd8e9f60214",
+    "ledger": 66026031,
+    "kind": "payment",
+    "operation_count": 2,
+    "fee_stroops": 300,
+    "fee_native": 3e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 3.459405e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "5.8700000"
+   },
+   {
+    "tx": "4a789fc5e27da7182bbca31c821d50c02d5d7f401107424ea782e33ca1768df3",
+    "ledger": 66026031,
+    "kind": "payment",
+    "operation_count": 2,
+    "fee_stroops": 300,
+    "fee_native": 3e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 3.459405e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "14.6800000"
+   },
+   {
+    "tx": "4d0186334a18a7e40a801cf3d0b7db898e850c28c5c0735760d116f9e90eccba",
+    "ledger": 66026030,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 100,
+    "fee_native": 1e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 1.1531350000000001e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "0.2100000"
+   },
+   {
+    "tx": "c9ffd6ece45b86b2affc988dc768df05d461d11ac140be192978c8ceb71f51d6",
+    "ledger": 66026030,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 200,
+    "fee_native": 2e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 2.3062700000000003e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "45.7400000"
+   },
+   {
+    "tx": "6bd74d8450ae408f286a7211b65546a2b38e83d8735603e72e161b4ab94d5264",
+    "ledger": 66026030,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 200,
+    "fee_native": 2e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 2.3062700000000003e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "23.3300000"
+   },
+   {
+    "tx": "3147c10720ab54d9eeaaa64e2b6802534790cf8b23bcaa2b927a6967295e5326",
+    "ledger": 66026030,
+    "kind": "payment",
+    "operation_count": 2,
+    "fee_stroops": 300,
+    "fee_native": 3e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 3.459405e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "482.2600000"
+   },
+   {
+    "tx": "b4db09078e84eded9f4451a27d5783c69b2c976bf6d566e556900ad76123d93d",
+    "ledger": 66026030,
+    "kind": "payment",
+    "operation_count": 3,
+    "fee_stroops": 300,
+    "fee_native": 3e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 3.459405e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "0.5000000"
+   },
+   {
+    "tx": "caec2befa801c6fbe6644af7c0bd0a99192fe2f5f80e7b5f96a5780c72bd4572",
+    "ledger": 66026030,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 100,
+    "fee_native": 1e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 1.1531350000000001e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "0.5000000"
+   },
+   {
+    "tx": "92528bfbaa20df61e1cc9da24397057f20acfeb57a1310a138df3b1264173e3a",
+    "ledger": 66026030,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 200,
+    "fee_native": 2e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 2.3062700000000003e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "45.6500000"
+   },
+   {
+    "tx": "da13babee95e3d714481571c207f7b0088b47b70e202899293ae67dc3f5c5341",
+    "ledger": 66026030,
+    "kind": "payment",
+    "operation_count": 2,
+    "fee_stroops": 300,
+    "fee_native": 3e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 3.459405e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "434.8500000"
+   },
+   {
+    "tx": "22c80de46d566dfe9136e85bf597d96c403a81e058db1405565a2aad20a264ff",
+    "ledger": 66026030,
+    "kind": "payment",
+    "operation_count": 1,
+    "fee_stroops": 200,
+    "fee_native": 2e-05,
+    "fee_unit": "XLM",
+    "fee_usd": 2.3062700000000003e-06,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount": "10.1800000"
+   }
+  ],
+  "errors": [],
+  "raw_examples": [
+   {
+    "payment": {
+     "_links": {
+      "self": {
+       "href": "https://horizon.stellar.org/operations/283579648124772353"
+      },
+      "transaction": {
+       "href": "https://horizon.stellar.org/transactions/5e414d5ff561816c772f72da449accb6f5f3f952fde99f2df48cacbb63cbe10b"
+      },
+      "effects": {
+       "href": "https://horizon.stellar.org/operations/283579648124772353/effects"
+      },
+      "succeeds": {
+       "href": "https://horizon.stellar.org/effects?order=desc&cursor=283579648124772353"
+      },
+      "precedes": {
+       "href": "https://horizon.stellar.org/effects?order=asc&cursor=283579648124772353"
+      }
+     },
+     "id": "283579648124772353",
+     "paging_token": "283579648124772353",
+     "transaction_successful": true,
+     "source_account": "GCMUVB4UEDW7MGKIPQK3HWR5T6UPQZ7YDDY4RZQ4CUN42ZAK7RTMLC27",
+     "type": "payment",
+     "type_i": 1,
+     "created_at": "2026-12-16T11:44:30Z",
+     "transaction_hash": "5e414d5ff561816c772f72da449accb6f5f3f952fde99f2df48cacbb63cbe10b",
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "from": "GCMUVB4UEDW7MGKIPQK3HWR5T6UPQZ7YDDY4RZQ4CUN42ZAK7RTMLC27",
+     "to": "GDRPIIK4LDSRDJBIAIXAPK44FYFKQPGMHZVRUBNGWYVEJ2JKJ5CWNBGC",
+     "amount": "0.5000000"
+    },
+    "transaction": {
+     "id": "5e414d5ff561816c772f72da449accb6f5f3f952fde99f2df48cacbb63cbe10b",
+     "paging_token": "283579648124772352",
+     "successful": true,
+     "hash": "5e414d5ff561816c772f72da449accb6f5f3f952fde99f2df48cacbb63cbe10b",
+     "ledger": 66026032,
+     "created_at": "2026-12-16T11:44:30Z",
+     "source_account": "GCMUVB4UEDW7MGKIPQK3HWR5T6UPQZ7YDDY4RZQ4CUN42ZAK7RTMLC27",
+     "source_account_sequence": "282549891060727817",
+     "fee_account": "GCMUVB4UEDW7MGKIPQK3HWR5T6UPQZ7YDDY4RZQ4CUN42ZAK7RTMLC27",
+     "fee_charged": "300",
+     "max_fee": "30000",
+     "operation_count": 3,
+     "memo_type": "none",
+     "signatures": [
+      "IrI/ucd7MYYUoiokNJeKJdpK+ccwJZiqj0gpIjxrKmZA1KU9GGsx7UUWH3FDeMMP+BtybE/m3B0b7YG7UbNuDw=="
+     ],
+     "preconditions": {
+      "timebounds": {
+       "min_time": "0",
+       "max_time": "1797421644"
+      }
+     }
+    }
+   }
+  ],
+  "head_ledger": 66026032,
+  "ledger_window": [
+   66026028,
+   66026032
+  ]
+ },
+ "ethereum": {
+  "chain": "ethereum",
+  "t": 1797421475.606,
+  "samples": [
+   {
+    "tx": "0x4d062ff178927759ad38cf6a0c556d37d903f78a9cb26350c3a6898780da8132",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 40360,
+    "effective_gas_price": 71813135,
+    "l1_fee": 0,
+    "fee_native": 2.8983781286e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.003982183154118041,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 17212800
+   },
+   {
+    "tx": "0xb3255f63e0c7d22d0cbdd040d5ac6107c4c18b5cd1eb2067f8aba0963e93eede",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 40360,
+    "effective_gas_price": 71813135,
+    "l1_fee": 0,
+    "fee_native": 2.8983781286e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.003982183154118041,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1250000000
+   },
+   {
+    "tx": "0x279e44961ffcd436b90e3e05c7a8951722908a0fac46694852832e782f89a842",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62260,
+    "effective_gas_price": 71813135,
+    "l1_fee": 0,
+    "fee_native": 4.4710857851e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.006142981248151368,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 783895616
+   },
+   {
+    "tx": "0xe1c4f445c82a9c1bea804a415a534308702803d9bf926905270a7b3a652fa15a",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 40348,
+    "effective_gas_price": 72137650,
+    "l1_fee": 0,
+    "fee_native": 2.9106099022e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.003998988815979157,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1100000000
+   },
+   {
+    "tx": "0x13c56af14a2a28882629fce64e1be9a2147becff80e679d25185a603c75a65b3",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62260,
+    "effective_gas_price": 75791313,
+    "l1_fee": 0,
+    "fee_native": 4.71876714738e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.00648327934063554,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 88460000
+   },
+   {
+    "tx": "0x4ae15ad1dbf528a91bec91a9e7c1bd7512c220b41ae89e6b0851827166c3dfe5",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 40324,
+    "effective_gas_price": 72813127,
+    "l1_fee": 0,
+    "fee_native": 2.936116533148e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.004034033268970697,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 150
+   },
+   {
+    "tx": "0x9fbd63974938d5cce87c83503a2e6f922483554561b09e1023d5c2748262236a",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 40336,
+    "effective_gas_price": 72813127,
+    "l1_fee": 0,
+    "fee_native": 2.936990290672e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.004035233755014435,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 278
+   },
+   {
+    "tx": "0xf6e2e6b89b1c5b2af5f770648270ceb9374a434db8aca5bbf5413fdfcc047e86",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 40336,
+    "effective_gas_price": 72813127,
+    "l1_fee": 0,
+    "fee_native": 2.936990290672e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.004035233755014435,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 278
+   },
+   {
+    "tx": "0x30d9009956101fb4e31243aa0f158d0ed3506b6f01327647352bc4373bf9bb5b",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62260,
+    "effective_gas_price": 72813127,
+    "l1_fee": 0,
+    "fee_native": 4.53334528702e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.006228521756921824,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 215000000
+   },
+   {
+    "tx": "0xc6b2cd4a2d0bceae367e5e3224c0a73934c0c03a47748a8d26ba283c9bc480b7",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62260,
+    "effective_gas_price": 72813127,
+    "l1_fee": 0,
+    "fee_native": 4.53334528702e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.006228521756921824,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 50570000
+   },
+   {
+    "tx": "0xf842c4185a46eb4036f32e39ba6e9e8287d47921b47b754c54182204eabd1397",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 45160,
+    "effective_gas_price": 78846801,
+    "l1_fee": 0,
+    "fee_native": 3.56072153316e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.004892199939662185,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 395000000
+   },
+   {
+    "tx": "0xffa94a1a48f7a380f6700808fa900653a6a3333aa3ab39848f6aebd5584a99e2",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 40348,
+    "effective_gas_price": 1086381533,
+    "l1_fee": 0,
+    "fee_native": 4.3833322093484e-05,
+    "fee_unit": "ETH",
+    "fee_usd": 0.060224135390510934,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1776917
+   },
+   {
+    "tx": "0x5bd8ee33ae920f8f6e65b1d09a967bf2cdc24b042d5abb9a0fdfea33197ca44f",
+    "block": 26642666,
+    "type": "0x0",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62248,
+    "effective_gas_price": 215953857,
+    "l1_fee": 0,
+    "fee_native": 1.3442695690536e-05,
+    "fee_unit": "ETH",
+    "fee_usd": 0.018469390103576577,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 100000000
+   },
+   {
+    "tx": "0x7cb35021adb34eab499e8918f5558825a6a7f64a1ef6004a21bf53bc5b564e2d",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62248,
+    "effective_gas_price": 221813127,
+    "l1_fee": 0,
+    "fee_native": 1.3807423529496e-05,
+    "fee_unit": "ETH",
+    "fee_usd": 0.018970502446998085,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 161000000
+   },
+   {
+    "tx": "0x8df2fb66cdce8e575f58d584a1f5d2d0b1ce29344f3dc7751e91d5e310edf2bf",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62248,
+    "effective_gas_price": 94911056,
+    "l1_fee": 0,
+    "fee_native": 5.908023413888e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.008117240149160208,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 380000000
+   },
+   {
+    "tx": "0xbd8a203c106836bd3627e8ef94dbe142673e0cd5833c99696c91fbfce7c22fea",
+    "block": 26642666,
+    "type": "0x0",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62260,
+    "effective_gas_price": 129572315,
+    "l1_fee": 0,
+    "fee_native": 8.0671723319e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.011083770417829026,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 200000000000
+   },
+   {
+    "tx": "0x8d1825e3c4a7281226ad4674893ed26e479676a409928bfa21e9f0d154aac03a",
+    "block": 26642666,
+    "type": "0x0",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62248,
+    "effective_gas_price": 1000000000,
+    "l1_fee": 0,
+    "fee_native": 6.2248e-05,
+    "fee_unit": "ETH",
+    "fee_usd": 0.08552470588,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 234005685
+   },
+   {
+    "tx": "0x2afde19829fea618aea19cf89bdf410473da0bb7bd974fe2ef517a3235a0345c",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 57448,
+    "effective_gas_price": 200000000,
+    "l1_fee": 0,
+    "fee_native": 1.14896e-05,
+    "fee_unit": "ETH",
+    "fee_usd": 0.015785963575999998,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 204000000
+   },
+   {
+    "tx": "0xae463190a37d9ce741a8c4d12b8a6e8d0b4a36b86bcc18d093583de570885ae1",
+    "block": 26642666,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 62248,
+    "effective_gas_price": 2071813127,
+    "l1_fee": 0,
+    "fee_native": 0.000128966223529496,
+    "fee_unit": "ETH",
+    "fee_usd": 0.17719120832499807,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 10000000
+   },
+   {
+    "tx": "0xb5b10985737341dcc0215a50c74de40acc7df825212e0fed35a3cea59bbdd6d9",
+    "block": 26642666,
+    "type": "0x0",
+    "kind": "token_transfer",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "gas_used": 40360,
+    "effective_gas_price": 1000000000,
+    "l1_fee": 0,
+    "fee_native": 4.036e-05,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0554520166,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 364796364
+   }
+  ],
+  "errors": [],
+  "raw_examples": [
+   {
+    "tx": {
+     "type": "0x2",
+     "chainId": "0x1",
+     "nonce": "0x2",
+     "gas": "0xb2be",
+     "maxFeePerGas": "0x894cbce",
+     "maxPriorityFeePerGas": "0x8",
+     "to": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "value": "0x0",
+     "accessList": [],
+     "input": "0xa9059cbb000000000000000000000000fc6c747299b4c5f44bea64649ada713035e6693b000000000000000000000000000000000000000000000000000000000106a580",
+     "r": "0x3e2c6a691cf42adff36634eb8a491030c607b60aab6bc4424e63d3b75dced044",
+     "s": "0x68fc7e3f15d38a858f559613bc95dc0f765460f7a397ab520d2a1fbafb7b5c88",
+     "yParity": "0x0",
+     "v": "0x0",
+     "hash": "0x4d062ff178927759ad38cf6a0c556d37d903f78a9cb26350c3a6898780da8132",
+     "blockHash": "0xcb1b09e149581dbae455215e585b5fca6c724c52b9483de3d614d8dda52fa8cb",
+     "blockNumber": "0x19688ea",
+     "transactionIndex": "0xea",
+     "from": "0x521103ccbb5985c88522087bc3e2a4124f68724d",
+     "gasPrice": "0x447c80f",
+     "blockTimestamp": "0x6b227997"
+    },
+    "receipt": {
+     "type": "0x2",
+     "status": "0x1",
+     "cumulativeGasUsed": "0x16de3f3",
+     "logs": [
+      {
+       "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x000000000000000000000000521103ccbb5985c88522087bc3e2a4124f68724d",
+        "0x000000000000000000000000fc6c747299b4c5f44bea64649ada713035e6693b"
+       ],
+       "data": "0x000000000000000000000000000000000000000000000000000000000106a580",
+       "blockHash": "0xcb1b09e149581dbae455215e585b5fca6c724c52b9483de3d614d8dda52fa8cb",
+       "blockNumber": "0x19688ea",
+       "blockTimestamp": "0x6b227997",
+       "transactionHash": "0x4d062ff178927759ad38cf6a0c556d37d903f78a9cb26350c3a6898780da8132",
+       "transactionIndex": "0xea",
+       "logIndex": "0x313",
+       "removed": false
+      }
+     ],
+     "logsBloom": "0x00000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000008000008000000000008000000000000000000000000000000000000000100000000000000000000000000000000000000000010000000000000000000000000000000000000080000000000010000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000002100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionHash": "0x4d062ff178927759ad38cf6a0c556d37d903f78a9cb26350c3a6898780da8132",
+     "transactionIndex": "0xea",
+     "blockHash": "0xcb1b09e149581dbae455215e585b5fca6c724c52b9483de3d614d8dda52fa8cb",
+     "blockNumber": "0x19688ea",
+     "gasUsed": "0x9da8",
+     "effectiveGasPrice": "0x447c80f",
+     "from": "0x521103ccbb5985c88522087bc3e2a4124f68724d",
+     "to": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "contractAddress": null
+    }
+   },
+   {
+    "tx": {
+     "type": "0x2",
+     "chainId": "0x1",
+     "nonce": "0x1b",
+     "gas": "0x11170",
+     "maxFeePerGas": "0x4d5f5f2",
+     "maxPriorityFeePerGas": "0x8",
+     "to": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "value": "0x0",
+     "accessList": [],
+     "input": "0xa9059cbb0000000000000000000000006fe39f2831caf58529779efdb73341aa64df50ab000000000000000000000000000000000000000000000000000000004a817c80",
+     "r": "0xf122ade26b534667c9764a84b0d5cb15fa49f603893c435443396336b6a6b4fc",
+     "s": "0x6e18b3935ec47afc8e1ffc52298778501c65a4532070850d8187e1b80eda4d9c",
+     "yParity": "0x0",
+     "v": "0x0",
+     "hash": "0xb3255f63e0c7d22d0cbdd040d5ac6107c4c18b5cd1eb2067f8aba0963e93eede",
+     "blockHash": "0xcb1b09e149581dbae455215e585b5fca6c724c52b9483de3d614d8dda52fa8cb",
+     "blockNumber": "0x19688ea",
+     "transactionIndex": "0xe9",
+     "from": "0xf170eec132269354db603c6005d2092b4e43d287",
+     "gasPrice": "0x447c80f",
+     "blockTimestamp": "0x6b227997"
+    },
+    "receipt": {
+     "type": "0x2",
+     "status": "0x1",
+     "cumulativeGasUsed": "0x16d464b",
+     "logs": [
+      {
+       "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x000000000000000000000000f170eec132269354db603c6005d2092b4e43d287",
+        "0x0000000000000000000000006fe39f2831caf58529779efdb73341aa64df50ab"
+       ],
+       "data": "0x000000000000000000000000000000000000000000000000000000004a817c80",
+       "blockHash": "0xcb1b09e149581dbae455215e585b5fca6c724c52b9483de3d614d8dda52fa8cb",
+       "blockNumber": "0x19688ea",
+       "blockTimestamp": "0x6b227997",
+       "transactionHash": "0xb3255f63e0c7d22d0cbdd040d5ac6107c4c18b5cd1eb2067f8aba0963e93eede",
+       "transactionIndex": "0xe9",
+       "logIndex": "0x312",
+       "removed": false
+      }
+     ],
+     "logsBloom": "0x00000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000008010000000000000000000000000400000000100000000000000000100000000000000000000000000000000000000010000000000000020000000000000000000000000000000000010000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionHash": "0xb3255f63e0c7d22d0cbdd040d5ac6107c4c18b5cd1eb2067f8aba0963e93eede",
+     "transactionIndex": "0xe9",
+     "blockHash": "0xcb1b09e149581dbae455215e585b5fca6c724c52b9483de3d614d8dda52fa8cb",
+     "blockNumber": "0x19688ea",
+     "gasUsed": "0x9da8",
+     "effectiveGasPrice": "0x447c80f",
+     "from": "0xf170eec132269354db603c6005d2092b4e43d287",
+     "to": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "contractAddress": null
+    }
+   }
+  ],
+  "tx_types": {
+   "0x2": 40,
+   "0x4": 3,
+   "0x0": 4
+  },
+  "head_block": 26642666,
+  "log_window": [
+   26642647,
+   26642666
+  ],
+  "candidates": 1001,
+  "rpc_calls": 69,
+  "rpc_failures": 0
+ },
+ "rayls": {
+  "chain": "rayls",
+  "t": 1797421475.611,
+  "samples": [
+   {
+    "tx": "0x802d3b4f25b1003450ebd41fd8225312bf5370c1960635aa3f76404a53d33713",
+    "block": 16532804,
+    "type": "0x0",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 48000000000,
+    "l1_fee": 0,
+    "fee_native": 0.001008,
+    "fee_unit": "USD",
+    "fee_usd": 0.001008,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 5000000000000000000
+   }
+  ],
+  "errors": [],
+  "raw_examples": [
+   {
+    "tx": {
+     "type": "0x0",
+     "chainId": "0x11cfd",
+     "nonce": "0x8d",
+     "gasPrice": "0xb2d05e000",
+     "gas": "0x5208",
+     "to": "0x96f541e006f83d30e351b2aa47650a26eee95340",
+     "value": "0x4563918244f40000",
+     "input": "0x",
+     "r": "0x81e4988d771a4a50c4603f6824f451e6d2c7fe0f9fd134c3ed08e34ff5a1476e",
+     "s": "0x4af3ea7ce4ad370e38102b20571b018a016013009d69c18209285807571fd21f",
+     "v": "0x23a1d",
+     "hash": "0x802d3b4f25b1003450ebd41fd8225312bf5370c1960635aa3f76404a53d33713",
+     "blockHash": "0xf43c1a82485c7fda29880425c43bc6e2260a9eaf5cf17f0aad33475c1d0a7b29",
+     "blockNumber": "0xfc4544",
+     "transactionIndex": "0x0",
+     "from": "0x5bb7dd6a6eb4a440d6c70e1165243190295e290b"
+    },
+    "receipt": {
+     "type": "0x0",
+     "status": "0x1",
+     "cumulativeGasUsed": "0x5208",
+     "logs": [
+      {
+       "address": "0x0000000000000000000000000000000000000400",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x0000000000000000000000005bb7dd6a6eb4a440d6c70e1165243190295e290b",
+        "0x00000000000000000000000096f541e006f83d30e351b2aa47650a26eee95340"
+       ],
+       "data": "0x0000000000000000000000000000000000000000000000004563918244f40000",
+       "blockHash": "0xf43c1a82485c7fda29880425c43bc6e2260a9eaf5cf17f0aad33475c1d0a7b29",
+       "blockNumber": "0xfc4544",
+       "blockTimestamp": "0x6b219b14",
+       "transactionHash": "0x802d3b4f25b1003450ebd41fd8225312bf5370c1960635aa3f76404a53d33713",
+       "transactionIndex": "0x0",
+       "logIndex": "0x0",
+       "removed": false
+      }
+     ],
+     "logsBloom": "0x00000000000010000000000000000000000000000000000000000000000000000000000000000000000c00000004000000000000000000000000000000000000000000000000000000000008000000000000000000000000000800000000000000000000000000000000000000000000000000040000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000804000000000040000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionHash": "0x802d3b4f25b1003450ebd41fd8225312bf5370c1960635aa3f76404a53d33713",
+     "transactionIndex": "0x0",
+     "blockHash": "0xf43c1a82485c7fda29880425c43bc6e2260a9eaf5cf17f0aad33475c1d0a7b29",
+     "blockNumber": "0xfc4544",
+     "gasUsed": "0x5208",
+     "effectiveGasPrice": "0xb2d05e000",
+     "from": "0x5bb7dd6a6eb4a440d6c70e1165243190295e290b",
+     "to": "0x96f541e006f83d30e351b2aa47650a26eee95340",
+     "contractAddress": null
+    }
+   }
+  ],
+  "tx_types": {
+   "0x0": 39,
+   "0x2": 2
+  },
+  "head_block": 16576862,
+  "log_window": [
+   16376863,
+   16576862
+  ],
+  "scan_window": [
+   16575363,
+   16576862
+  ],
+  "candidates": 41,
+  "rpc_calls": 158,
+  "rpc_failures": 0
+ },
+ "base": {
+  "chain": "base",
+  "t": 1797421475.608,
+  "samples": [
+   {
+    "tx": "0xb5f43950a4b57912fc1b51b602240089b264d09aa898ccfd34b7fdf888f5f11f",
+    "block": 71155500,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40271,
+    "effective_gas_price": 8000000,
+    "l1_fee": 710467161,
+    "fee_native": 3.22878467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0004436140267788485,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 147493215
+   },
+   {
+    "tx": "0x07a3ac854d88ad1b3a4f18ff295844758e7cb6509580e22fd13e155ac9973976",
+    "block": 71155499,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40271,
+    "effective_gas_price": 8000000,
+    "l1_fee": 710467161,
+    "fee_native": 3.22878467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0004436140267788485,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 147540000
+   },
+   {
+    "tx": "0x5328450bfc5854023a1e15a7009787324eebf1cfaa713303ecd08f5a285af1f3",
+    "block": 71155497,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 62171,
+    "effective_gas_price": 8161403,
+    "l1_fee": 710467161,
+    "fee_native": 5.08113053074e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0006981143075752263,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 23540000
+   },
+   {
+    "tx": "0x7e072a5c7ba0e86147e1db43bbe7971cc28962a45a8d6fc6164dc14b41add357",
+    "block": 71155496,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40271,
+    "effective_gas_price": 8000000,
+    "l1_fee": 710467161,
+    "fee_native": 3.22878467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0004436140267788485,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 147557873
+   },
+   {
+    "tx": "0xb19514b09f3930de10965464245f18cf0b1801387ce71f95f887ffe3264f518f",
+    "block": 71155493,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40259,
+    "effective_gas_price": 6000000,
+    "l1_fee": 710467161,
+    "fee_native": 2.42264467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.00033285563068884854,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 210000
+   },
+   {
+    "tx": "0x6001bc0d9cdbe2ae2eb8a73f1b267965705dab43fe4b9ad89f0f9623d2ec039e",
+    "block": 71155492,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40283,
+    "effective_gas_price": 8000000,
+    "l1_fee": 710467161,
+    "fee_native": 3.22974467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.00044374592453884853,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 11407540000
+   },
+   {
+    "tx": "0x58622782fee15c3b52d269d7e48abe8c5ccab1854d151740d24352bacec87eb8",
+    "block": 71155491,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 45059,
+    "effective_gas_price": 6000000,
+    "l1_fee": 710467161,
+    "fee_native": 2.71064467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0003724249586888485,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 5326341
+   },
+   {
+    "tx": "0xea565e6038e9a67e4dd453c0bc90a4513e473bdba4f3ceb1c024ce3a17a168cc",
+    "block": 71155491,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40271,
+    "effective_gas_price": 8000000,
+    "l1_fee": 710467161,
+    "fee_native": 3.22878467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0004436140267788485,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 147450000
+   },
+   {
+    "tx": "0xbfcdbdc8cdab3ac20ddf129fd41186102daa4ea4e0cc73fc4c529047938836ba",
+    "block": 71155491,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 45071,
+    "effective_gas_price": 10024999,
+    "l1_fee": 710467161,
+    "fee_native": 4.5254719709e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0006217704332338492,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 25400000
+   },
+   {
+    "tx": "0x785bfb4ddcf5c4bfcba0d1549cdc337aad504d069cd6bf1beaef1317ef5a7ce8",
+    "block": 71155490,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 45059,
+    "effective_gas_price": 6000000,
+    "l1_fee": 710467161,
+    "fee_native": 2.71064467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0003724249586888485,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 470000
+   },
+   {
+    "tx": "0xa099c1dfd6c98856ebc11ae518b2fba00b55a51aed04445a3e735523fafc6b5c",
+    "block": 71155490,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40271,
+    "effective_gas_price": 8557629,
+    "l1_fee": 710467161,
+    "fee_native": 3.4533474462e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.00047446749234947966,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 68080773
+   },
+   {
+    "tx": "0x2b4f87278820c7bc8e5126a36579ff1aa76695a1e16955f10e8aaaa284b5c147",
+    "block": 71155489,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 62171,
+    "effective_gas_price": 106000000,
+    "l1_fee": 710467161,
+    "fee_native": 6.590836467161e-06,
+    "fee_unit": "ETH",
+    "fee_usd": 0.009055380901508849,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 900504126
+   },
+   {
+    "tx": "0x146c44bffb30c662cbbce6189ee254a6c76adbbd6ebcc9baea490f73118b23cd",
+    "block": 71155488,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40259,
+    "effective_gas_price": 11000000,
+    "l1_fee": 710467161,
+    "fee_native": 4.43559467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0006094218765138486,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 11808251
+   },
+   {
+    "tx": "0x52c988866aec3e6c706eaf949a7acc41d215988a0a5c72e72d0ca7bffc6dea14",
+    "block": 71155480,
+    "type": "0x0",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 45047,
+    "effective_gas_price": 6000000,
+    "l1_fee": 710467161,
+    "fee_native": 2.70992467161e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.00037232603536884856,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 740000
+   },
+   {
+    "tx": "0x52c9f9bb649503920626fb6d57536ac3377ae9c442fe00205b5ed93438598b7f",
+    "block": 71155480,
+    "type": "0x0",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 45071,
+    "effective_gas_price": 1000000000,
+    "l1_fee": 710467161,
+    "fee_native": 4.5071710467161e-05,
+    "fee_unit": "ETH",
+    "fee_usd": 0.06192560052069885,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 399100538
+   },
+   {
+    "tx": "0x05e6a9beedd43f73e7451600612e08a95cdf306ab9e5bec885dac23e4d095418",
+    "block": 71155477,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 62171,
+    "effective_gas_price": 8388433,
+    "l1_fee": 710467161,
+    "fee_native": 5.22227735204e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0007175069633675078,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 23540000
+   },
+   {
+    "tx": "0x595ae46f63eb09d80cc5e415ebf3ede4da856d2e201b46f934f417febac097de",
+    "block": 71155472,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 62171,
+    "effective_gas_price": 8388136,
+    "l1_fee": 710467161,
+    "fee_native": 5.22209270417e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0007174815939503809,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 23540000
+   },
+   {
+    "tx": "0x6ee945f3ff58b4227f1d835f7caaac314594a45ea6c714c3e96bc4ea8efa26f3",
+    "block": 71155471,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40271,
+    "effective_gas_price": 8000230,
+    "l1_fee": 707710297,
+    "fee_native": 3.22884972627e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0004436229648662773,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 524326581
+   },
+   {
+    "tx": "0x15db37d983399093ebef59a001bcb05b12a7bda48322fd6de7628c30ed4d0b5f",
+    "block": 71155471,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40283,
+    "effective_gas_price": 8000230,
+    "l1_fee": 707710297,
+    "fee_native": 3.22980975387e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0004437548664183379,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 16000158303
+   },
+   {
+    "tx": "0x540fdabcf984eb71073307be09a25cd6ca8fd68f69a72b62d3ff785a8b37b950",
+    "block": 71155471,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "gas_used": 40271,
+    "effective_gas_price": 8000230,
+    "l1_fee": 707710297,
+    "fee_native": 3.22884972627e-07,
+    "fee_unit": "ETH",
+    "fee_usd": 0.0004436229648662773,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 20100000000
+   }
+  ],
+  "errors": [],
+  "raw_examples": [
+   {
+    "tx": {
+     "type": "0x2",
+     "chainId": "0x2105",
+     "nonce": "0x0",
+     "gas": "0xb264",
+     "maxFeePerGas": "0x728e2c0",
+     "maxPriorityFeePerGas": "0x2dc6c0",
+     "to": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "value": "0x0",
+     "accessList": [],
+     "input": "0xa9059cbb0000000000000000000000006dcbce46a8b494c885d0e7b6817d2b519df644670000000000000000000000000000000000000000000000000000000008ca915f",
+     "r": "0x84df6d1529e0b7f14f26f46ce94739cc54e06664ef2ac94787eabb314a7e4aa9",
+     "s": "0x4df7f6562cfdd841fd1e1eb149eb81a26e84f90bc6d7af3680da8403295ad6b4",
+     "yParity": "0x0",
+     "v": "0x0",
+     "hash": "0xb5f43950a4b57912fc1b51b602240089b264d09aa898ccfd34b7fdf888f5f11f",
+     "blockHash": "0x31c6507ffaa8ee5fdbfe763aa233ec91c7aaffafda02d850d3c3aba100c297d9",
+     "blockNumber": "0x43dbf2c",
+     "transactionIndex": "0x1b",
+     "blockTimestamp": "0x6b2279a3",
+     "blockTimestampMs": "0x1a27eab2710",
+     "from": "0x223d275201718ce27fae47ff54c257727be6eb17",
+     "gasPrice": "0x7a1200"
+    },
+    "receipt": {
+     "type": "0x2",
+     "status": "0x1",
+     "cumulativeGasUsed": "0x773895",
+     "logs": [
+      {
+       "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x000000000000000000000000223d275201718ce27fae47ff54c257727be6eb17",
+        "0x0000000000000000000000006dcbce46a8b494c885d0e7b6817d2b519df64467"
+       ],
+       "data": "0x0000000000000000000000000000000000000000000000000000000008ca915f",
+       "blockHash": "0x31c6507ffaa8ee5fdbfe763aa233ec91c7aaffafda02d850d3c3aba100c297d9",
+       "blockNumber": "0x43dbf2c",
+       "blockTimestamp": "0x6b2279a3",
+       "transactionHash": "0xb5f43950a4b57912fc1b51b602240089b264d09aa898ccfd34b7fdf888f5f11f",
+       "transactionIndex": "0x1b",
+       "logIndex": "0xcb",
+       "removed": false,
+       "blockTimestampMs": "0x1a27eab2710"
+      }
+     ],
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000800100000000000000000000000000000000000000000000000000000000008000000100000000000080000000000040000000000800000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000004000000000000000800000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000",
+     "transactionHash": "0xb5f43950a4b57912fc1b51b602240089b264d09aa898ccfd34b7fdf888f5f11f",
+     "transactionIndex": "0x1b",
+     "blockHash": "0x31c6507ffaa8ee5fdbfe763aa233ec91c7aaffafda02d850d3c3aba100c297d9",
+     "blockNumber": "0x43dbf2c",
+     "gasUsed": "0x9d4f",
+     "effectiveGasPrice": "0x7a1200",
+     "blobGasUsed": "0x39d0",
+     "from": "0x223d275201718ce27fae47ff54c257727be6eb17",
+     "to": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "contractAddress": null,
+     "l1GasPrice": "0x42171a9",
+     "l1GasUsed": "0x640",
+     "l1Fee": "0x2a58de59",
+     "l1BaseFeeScalar": "0x8dd",
+     "l1BlobBaseFee": "0x425230",
+     "l1BlobBaseFeeScalar": "0x101c12",
+     "daFootprintGasScalar": "0x94"
+    }
+   },
+   {
+    "tx": {
+     "type": "0x2",
+     "chainId": "0x2105",
+     "nonce": "0x0",
+     "gas": "0xb264",
+     "maxFeePerGas": "0x728e2c0",
+     "maxPriorityFeePerGas": "0x2dc6c0",
+     "to": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "value": "0x0",
+     "accessList": [],
+     "input": "0xa9059cbb0000000000000000000000006dcbce46a8b494c885d0e7b6817d2b519df644670000000000000000000000000000000000000000000000000000000008cb4820",
+     "r": "0xf33856468c56cfdded017c0a148445254cfe9fa2cb53e79c9487fbf3cd32b0fc",
+     "s": "0x9e7c535254cc5d0760f44452254e99fc4059da08d5b822a680a5f50cdadf3e2",
+     "yParity": "0x0",
+     "v": "0x0",
+     "hash": "0x07a3ac854d88ad1b3a4f18ff295844758e7cb6509580e22fd13e155ac9973976",
+     "blockHash": "0x87821ad12708cd00fb855e272b15a930748a14678d71aba86aa92fb1a7f53371",
+     "blockNumber": "0x43dbf2b",
+     "transactionIndex": "0x16",
+     "blockTimestamp": "0x6b2279a3",
+     "blockTimestampMs": "0x1a27eab2648",
+     "from": "0xf63ae666be75146b50b120cb96b980709385e416",
+     "gasPrice": "0x7a1200"
+    },
+    "receipt": {
+     "type": "0x2",
+     "status": "0x1",
+     "cumulativeGasUsed": "0x407ab6",
+     "logs": [
+      {
+       "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x000000000000000000000000f63ae666be75146b50b120cb96b980709385e416",
+        "0x0000000000000000000000006dcbce46a8b494c885d0e7b6817d2b519df64467"
+       ],
+       "data": "0x0000000000000000000000000000000000000000000000000000000008cb4820",
+       "blockHash": "0x87821ad12708cd00fb855e272b15a930748a14678d71aba86aa92fb1a7f53371",
+       "blockNumber": "0x43dbf2b",
+       "blockTimestamp": "0x6b2279a3",
+       "transactionHash": "0x07a3ac854d88ad1b3a4f18ff295844758e7cb6509580e22fd13e155ac9973976",
+       "transactionIndex": "0x16",
+       "logIndex": "0x7a",
+       "removed": false,
+       "blockTimestampMs": "0x1a27eab2648"
+      }
+     ],
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000800100000100000000000000000000000000000000000000000000000000008000000100000000000080000000000000000000000800000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000004000020000000000000000000000000000000000000000000000000000000002000000000000000000000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "transactionHash": "0x07a3ac854d88ad1b3a4f18ff295844758e7cb6509580e22fd13e155ac9973976",
+     "transactionIndex": "0x16",
+     "blockHash": "0x87821ad12708cd00fb855e272b15a930748a14678d71aba86aa92fb1a7f53371",
+     "blockNumber": "0x43dbf2b",
+     "gasUsed": "0x9d4f",
+     "effectiveGasPrice": "0x7a1200",
+     "blobGasUsed": "0x39d0",
+     "from": "0xf63ae666be75146b50b120cb96b980709385e416",
+     "to": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "contractAddress": null,
+     "l1GasPrice": "0x42171a9",
+     "l1GasUsed": "0x640",
+     "l1Fee": "0x2a58de59",
+     "l1BaseFeeScalar": "0x8dd",
+     "l1BlobBaseFee": "0x425230",
+     "l1BlobBaseFeeScalar": "0x101c12",
+     "daFootprintGasScalar": "0x94"
+    }
+   }
+  ],
+  "tx_types": {
+   "0x2": 364,
+   "0x0": 11
+  },
+  "head_block": 71155501,
+  "log_window": [
+   71155352,
+   71155501
+  ],
+  "candidates": 1773,
+  "rpc_calls": 407,
+  "rpc_failures": 10
+ },
+ "solana": {
+  "chain": "solana",
+  "t": 1797421475.614,
+  "samples": [
+   {
+    "tx": "dSioWALvRyvk9ZLej7AvrS482W4wdKfcKPS4F8i83cddfmjcgu2whteKiomSp6Aec8jKsgta3Gf5FhTwhxWB3qZ",
+    "slot": 482192953,
+    "kind": "transferChecked",
+    "fee_lamports": 11200,
+    "fee_native": 1.12e-05,
+    "fee_unit": "SOL",
+    "fee_usd": 0.000619976,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": "1003777"
+   },
+   {
+    "tx": "3eopLhs1C9AZ6Zf9GHq8dLMKP6kiiDSqRQjH4ayPmPSU19VU35qFDDL9J3LkJTMaxyUpd1ZxcLhS925WqAwfV9UC",
+    "slot": 482192953,
+    "kind": "transferChecked",
+    "fee_lamports": 7843,
+    "fee_native": 7.843e-06,
+    "fee_unit": "SOL",
+    "fee_usd": 0.0004341492649999999,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": "208224"
+   },
+   {
+    "tx": "4yQTcYPShczM7azAiBuK85hqCYR7VwkHsTxLbRsCzCeZFqm4UyNDAQCPsuupBurWv2pNwANufKNaSBU7wxgrXTC4",
+    "slot": 482192951,
+    "kind": "transferChecked",
+    "fee_lamports": 5100,
+    "fee_native": 5.1e-06,
+    "fee_unit": "SOL",
+    "fee_usd": 0.0002823105,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": "1111"
+   },
+   {
+    "tx": "LhQU4CR1MDLv96MxJ47fFDW3rEM1U4dJryb5xvFwP9UWiAjtEtLDzkGrAd2chVyW2tMG7XD6aE6M8hsNkF6m5B2",
+    "slot": 482192951,
+    "kind": "transferChecked",
+    "fee_lamports": 5100,
+    "fee_native": 5.1e-06,
+    "fee_unit": "SOL",
+    "fee_usd": 0.0002823105,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": "1111"
+   }
+  ],
+  "errors": [],
+  "raw_examples": [
+   {
+    "blockTime": 1797421474,
+    "meta": {
+     "computeUnitsConsumed": 30125,
+     "costUnits": 33730,
+     "err": null,
+     "fee": 11200,
+     "innerInstructions": [
+      {
+       "index": 1,
+       "instructions": [
+        {
+         "parsed": {
+          "info": {
+           "extensionTypes": [
+            "immutableOwner"
+           ],
+           "mint": "So11111111111111111111111111111111111111112"
+          },
+          "type": "getAccountDataSize"
+         },
+         "program": "spl-token",
+         "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "stackHeight": 2
+        },
+        {
+         "parsed": {
+          "info": {
+           "lamports": 754475,
+           "newAccount": "GtmoHXJ2V3CSrbywaqhNDQrBjpKkPLNJcH9o2FjDbMh8",
+           "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+           "source": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+           "space": 165
+          },
+          "type": "createAccount"
+         },
+         "program": "system",
+         "programId": "11111111111111111111111111111111",
+         "stackHeight": 2
+        },
+        {
+         "parsed": {
+          "info": {
+           "account": "GtmoHXJ2V3CSrbywaqhNDQrBjpKkPLNJcH9o2FjDbMh8"
+          },
+          "type": "initializeImmutableOwner"
+         },
+         "program": "spl-token",
+         "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "stackHeight": 2
+        },
+        {
+         "parsed": {
+          "info": {
+           "account": "GtmoHXJ2V3CSrbywaqhNDQrBjpKkPLNJcH9o2FjDbMh8",
+           "mint": "So11111111111111111111111111111111111111112",
+           "owner": "7utkDCii1ETSsSKEd6JbkjBGtNNBuPwSQFrzUxTRjzJY"
+          },
+          "type": "initializeAccount3"
+         },
+         "program": "spl-token",
+         "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+         "stackHeight": 2
+        }
+       ]
+      }
+     ],
+     "logMessages": [
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+      "Program log: CreateIdempotent",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 4435 of 120000 compute units",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+      "Program log: CreateIdempotent",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 108638 compute units",
+      "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+      "Program 11111111111111111111111111111111 invoke [2]",
+      "Program 11111111111111111111111111111111 success",
+      "Program log: Initialize the associated token account",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 103549 compute units",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 229 of 101088 compute units",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 15010 of 115565 compute units",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+      "Program log: CreateIdempotent",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 5937 of 100555 compute units",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+      "Program 11111111111111111111111111111111 invoke [1]",
+      "Program 11111111111111111111111111111111 success",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+      "Program log: CreateIdempotent",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 4338 of 94468 compute units",
+      "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [1]",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 90130 compute units",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+      "Program 11111111111111111111111111111111 invoke [1]",
+      "Program 11111111111111111111111111111111 success"
+     ],
+     "postBalances": [
+      45416847635,
+      15244525,
+      6620509153,
+      2039280,
+      754475,
+      754475,
+      1488440,
+      1,
+      1945766761421,
+      271230698,
+      3389712899,
+      67553262,
+      564489824997,
+      10000000
+     ],
+     "postTokenBalances": [
+      {
+       "accountIndex": 3,
+       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "owner": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+       "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+       "uiTokenAmount": {
+        "amount": "22315412",
+        "decimals": 6,
+        "uiAmount": 22.315412,
+        "uiAmountString": "22.315412"
+       }
+      },
+      {
+       "accountIndex": 4,
+       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "owner": "7utkDCii1ETSsSKEd6JbkjBGtNNBuPwSQFrzUxTRjzJY",
+       "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+       "uiTokenAmount": {
+        "amount": "71393589",
+        "decimals": 6,
+        "uiAmount": 71.393589,
+        "uiAmountString": "71.393589"
+       }
+      },
+      {
+       "accountIndex": 5,
+       "mint": "So11111111111111111111111111111111111111112",
+       "owner": "7utkDCii1ETSsSKEd6JbkjBGtNNBuPwSQFrzUxTRjzJY",
+       "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+       "uiTokenAmount": {
+        "amount": "0",
+        "decimals": 9,
+        "uiAmount": null,
+        "uiAmountString": "0"
+       }
+      },
+      {
+       "accountIndex": 6,
+       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "owner": "As2cXKLJRrwFqEHYENHWez3Md51YYo7rg2V3ipRsPCvx",
+       "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+       "uiTokenAmount": {
+        "amount": "0",
+        "decimals": 6,
+        "uiAmount": null,
+        "uiAmountString": "0"
+       }
+      }
+     ],
+     "preBalances": [
+      45432538235,
+      329600,
+      6620499153,
+      2039280,
+      754475,
+      0,
+      1488440,
+      1,
+      1945766761421,
+      271230698,
+      3389712899,
+      67553262,
+      564489824997,
+      10000000
+     ],
+     "preTokenBalances": [
+      {
+       "accountIndex": 3,
+       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "owner": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+       "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+       "uiTokenAmount": {
+        "amount": "21311635",
+        "decimals": 6,
+        "uiAmount": 21.311635,
+        "uiAmountString": "21.311635"
+       }
+      },
+      {
+       "accountIndex": 4,
+       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "owner": "7utkDCii1ETSsSKEd6JbkjBGtNNBuPwSQFrzUxTRjzJY",
+       "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+       "uiTokenAmount": {
+        "amount": "72397366",
+        "decimals": 6,
+        "uiAmount": 72.397366,
+        "uiAmountString": "72.397366"
+       }
+      },
+      {
+       "accountIndex": 6,
+       "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "owner": "As2cXKLJRrwFqEHYENHWez3Md51YYo7rg2V3ipRsPCvx",
+       "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+       "uiTokenAmount": {
+        "amount": "0",
+        "decimals": 6,
+        "uiAmount": null,
+        "uiAmountString": "0"
+       }
+      }
+     ],
+     "rewards": [],
+     "status": {
+      "Ok": null
+     }
+    },
+    "slot": 482192953,
+    "transaction": {
+     "message": {
+      "accountKeys": [
+       {
+        "pubkey": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+        "signer": true,
+        "source": "transaction",
+        "writable": true
+       },
+       {
+        "pubkey": "7utkDCii1ETSsSKEd6JbkjBGtNNBuPwSQFrzUxTRjzJY",
+        "signer": true,
+        "source": "transaction",
+        "writable": true
+       },
+       {
+        "pubkey": "4vieeGHPYPG2MmyPRcYjdiDmmhN3ww7hsFNap8pVN3Ey",
+        "signer": false,
+        "source": "transaction",
+        "writable": true
+       },
+       {
+        "pubkey": "7xrjio4HMDaBCXCHdFoqBUvP3epvh7DKnECpmVBZ5ZW3",
+        "signer": false,
+        "source": "transaction",
+        "writable": true
+       },
+       {
+        "pubkey": "FMKDaYauXTdTP8E2TLQpZbaj2rTi5EYBDNuofKTtKEtJ",
+        "signer": false,
+        "source": "transaction",
+        "writable": true
+       },
+       {
+        "pubkey": "GtmoHXJ2V3CSrbywaqhNDQrBjpKkPLNJcH9o2FjDbMh8",
+        "signer": false,
+        "source": "transaction",
+        "writable": true
+       },
+       {
+        "pubkey": "H682RouZscXBgBz6cqsubaAbC4iymdzCTemnUtTAmL6t",
+        "signer": false,
+        "source": "transaction",
+        "writable": true
+       },
+       {
+        "pubkey": "11111111111111111111111111111111",
+        "signer": false,
+        "source": "transaction",
+        "writable": false
+       },
+       {
+        "pubkey": "So11111111111111111111111111111111111111112",
+        "signer": false,
+        "source": "transaction",
+        "writable": false
+       },
+       {
+        "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "signer": false,
+        "source": "transaction",
+        "writable": false
+       },
+       {
+        "pubkey": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "signer": false,
+        "source": "transaction",
+        "writable": false
+       },
+       {
+        "pubkey": "As2cXKLJRrwFqEHYENHWez3Md51YYo7rg2V3ipRsPCvx",
+        "signer": false,
+        "source": "transaction",
+        "writable": false
+       },
+       {
+        "pubkey": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "signer": false,
+        "source": "transaction",
+        "writable": false
+       },
+       {
+        "pubkey": "jitodontfront111111111111111111nopainnogain",
+        "signer": false,
+        "source": "transaction",
+        "writable": false
+       }
+      ],
+      "instructions": [
+       {
+        "parsed": {
+         "info": {
+          "account": "FMKDaYauXTdTP8E2TLQpZbaj2rTi5EYBDNuofKTtKEtJ",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "source": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+          "systemProgram": "11111111111111111111111111111111",
+          "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "wallet": "7utkDCii1ETSsSKEd6JbkjBGtNNBuPwSQFrzUxTRjzJY"
+         },
+         "type": "createIdempotent"
+        },
+        "program": "spl-associated-token-account",
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "stackHeight": 1
+       },
+       {
+        "parsed": {
+         "info": {
+          "account": "GtmoHXJ2V3CSrbywaqhNDQrBjpKkPLNJcH9o2FjDbMh8",
+          "mint": "So11111111111111111111111111111111111111112",
+          "source": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+          "systemProgram": "11111111111111111111111111111111",
+          "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "wallet": "7utkDCii1ETSsSKEd6JbkjBGtNNBuPwSQFrzUxTRjzJY"
+         },
+         "type": "createIdempotent"
+        },
+        "program": "spl-associated-token-account",
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "stackHeight": 1
+       },
+       {
+        "parsed": {
+         "info": {
+          "account": "H682RouZscXBgBz6cqsubaAbC4iymdzCTemnUtTAmL6t",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "source": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+          "systemProgram": "11111111111111111111111111111111",
+          "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "wallet": "As2cXKLJRrwFqEHYENHWez3Md51YYo7rg2V3ipRsPCvx"
+         },
+         "type": "createIdempotent"
+        },
+        "program": "spl-associated-token-account",
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "stackHeight": 1
+       },
+       {
+        "parsed": {
+         "info": {
+          "destination": "7utkDCii1ETSsSKEd6JbkjBGtNNBuPwSQFrzUxTRjzJY",
+          "lamports": 14914925,
+          "source": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT"
+         },
+         "type": "transfer"
+        },
+        "program": "system",
+        "programId": "11111111111111111111111111111111",
+        "stackHeight": 1
+       },
+       {
+        "parsed": {
+         "info": {
+          "account": "7xrjio4HMDaBCXCHdFoqBUvP3epvh7DKnECpmVBZ5ZW3",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "source": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+          "systemProgram": "11111111111111111111111111111111",
+          "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "wallet": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT"
+         },
+         "type": "createIdempotent"
+        },
+        "program": "spl-associated-token-account",
+        "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "stackHeight": 1
+       },
+       {
+        "parsed": {
+         "info": {
+          "authority": "7utkDCii1ETSsSKEd6JbkjBGtNNBuPwSQFrzUxTRjzJY",
+          "destination": "7xrjio4HMDaBCXCHdFoqBUvP3epvh7DKnECpmVBZ5ZW3",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "source": "FMKDaYauXTdTP8E2TLQpZbaj2rTi5EYBDNuofKTtKEtJ",
+          "tokenAmount": {
+           "amount": "1003777",
+           "decimals": 6,
+           "uiAmount": 1.003777,
+           "uiAmountString": "1.003777"
+          }
+         },
+         "type": "transferChecked"
+        },
+        "program": "spl-token",
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "stackHeight": 1
+       },
+       {
+        "parsed": {
+         "info": {
+          "destination": "4vieeGHPYPG2MmyPRcYjdiDmmhN3ww7hsFNap8pVN3Ey",
+          "lamports": 10000,
+          "source": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT"
+         },
+         "type": "transfer"
+        },
+        "program": "system",
+        "programId": "11111111111111111111111111111111",
+        "stackHeight": 1
+       }
+      ],
+      "recentBlockhash": "9T9JZxBwDbyuPmYpTF48nAwcZXKXfaa1HeAB5aYWja3R",
+      "transactionConfig": {
+       "computeUnitLimit": 120000,
+       "heapSize": null,
+       "loadedAccountsDataSizeLimit": 67108864,
+       "priorityFee": 1200
+      }
+     },
+     "signatures": [
+      "dSioWALvRyvk9ZLej7AvrS482W4wdKfcKPS4F8i83cddfmjcgu2whteKiomSp6Aec8jKsgta3Gf5FhTwhxWB3qZ",
+      "EpUyinps84os9RXqT63Zqq1kivDUxbrkoMAJAgZ6YZDBzfuKana7ysvbAqBe4b72PaFR9WBgtz7ZSbBbeG6UHja"
+     ]
+    },
+    "transactionIndex": 164,
+    "version": 1
+   }
+  ],
+  "skipped_not_simple": 50,
+  "rpc_calls": 55,
+  "rpc_failures": 0
+ },
+ "arc": {
+  "chain": "arc",
+  "t": 1797421475.61,
+  "samples": [
+   {
+    "tx": "0x7a11cb81045878d77ecf0573692fdbb89e9e773ff6cb579ea8789518c57f0e25",
+    "block": 36656581,
+    "type": "0x0",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 50000000000,
+    "l1_fee": 0,
+    "fee_native": 0.00105,
+    "fee_unit": "USD",
+    "fee_usd": 0.00105,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 67895221306434939
+   },
+   {
+    "tx": "0x704e3341f0abf0ccf8970f1a9e5ecf315a567041d2f590e4c6b29131ff74c56f",
+    "block": 36656456,
+    "type": "0x2",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 25000000000,
+    "l1_fee": 0,
+    "fee_native": 0.000525,
+    "fee_unit": "USD",
+    "fee_usd": 0.000525,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 39307906000000000000
+   },
+   {
+    "tx": "0x9fd594218cff3df880bfe0ccdc66093ecffa0838732911d77b67d01562c95061",
+    "block": 36656164,
+    "type": "0x2",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 27500000000,
+    "l1_fee": 0,
+    "fee_native": 0.0005775,
+    "fee_unit": "USD",
+    "fee_usd": 0.0005775,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 114460000000000000000
+   },
+   {
+    "tx": "0xa2a18d089978f5290284433eb0eca884d7321e46c1f6e7881c858119a030046a",
+    "block": 36656162,
+    "type": "0x2",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 27500000000,
+    "l1_fee": 0,
+    "fee_native": 0.0005775,
+    "fee_unit": "USD",
+    "fee_usd": 0.0005775,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 9999998979422500000000000
+   },
+   {
+    "tx": "0xdd8a0437711a7e0e5dba8c3f8e51cddede5e56ab970bbc53e35e89e8c8cb485c",
+    "block": 36656096,
+    "type": "0x0",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 50000000000,
+    "l1_fee": 0,
+    "fee_native": 0.00105,
+    "fee_unit": "USD",
+    "fee_usd": 0.00105,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 93110342635597726
+   },
+   {
+    "tx": "0xd716bc8152d324c96ee45678e4b73790485443008173eeb66af83d290c6d5afb",
+    "block": 36656087,
+    "type": "0x2",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 22000000000,
+    "l1_fee": 0,
+    "fee_native": 0.000462,
+    "fee_unit": "USD",
+    "fee_usd": 0.000462,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 6049998659809486383500
+   },
+   {
+    "tx": "0xa83c74f2c188b60df470ad0b119a33fe0d8874ddb2ff852e8222c0ec76bb497c",
+    "block": 36656056,
+    "type": "0x2",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 40000000000,
+    "l1_fee": 0,
+    "fee_native": 0.00084,
+    "fee_unit": "USD",
+    "fee_usd": 0.00084,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 6050000000000000000000
+   },
+   {
+    "tx": "0xfc16ad16187869eac803707d98b15e91f49f5338df87382b7663fa7759e08ddd",
+    "block": 36655620,
+    "type": "0x2",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 21000000000,
+    "l1_fee": 0,
+    "fee_native": 0.000441,
+    "fee_unit": "USD",
+    "fee_usd": 0.000441,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 99999559000000000000
+   },
+   {
+    "tx": "0x07fa42be7b99e06c3abdc16587362ae7978e323756f778d12a57f6ef039edccc",
+    "block": 36655589,
+    "type": "0x2",
+    "kind": "native_transfer",
+    "token": "native",
+    "gas_used": 21000,
+    "effective_gas_price": 22000000000,
+    "l1_fee": 0,
+    "fee_native": 0.000462,
+    "fee_unit": "USD",
+    "fee_usd": 0.000462,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 29998659809486383500
+   },
+   {
+    "tx": "0xb19a38a2e5bf78303e609e8befdd6073c8e0dce8e09fb21dd502552c620bc8f9",
+    "block": 36656558,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x3600000000000000000000000000000000000000",
+    "gas_used": 73962,
+    "effective_gas_price": 20001000000,
+    "l1_fee": 0,
+    "fee_native": 0.001479313962,
+    "fee_unit": "USD",
+    "fee_usd": 0.001479313962,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 50942021
+   },
+   {
+    "tx": "0x206222414d8e08d8256e5d3743a368086ebee7259937fa1bdc466000b2b94391",
+    "block": 36656201,
+    "type": "0x0",
+    "kind": "token_transfer",
+    "token": "0x3600000000000000000000000000000000000000",
+    "gas_used": 48962,
+    "effective_gas_price": 37500000000,
+    "l1_fee": 0,
+    "fee_native": 0.001836075,
+    "fee_unit": "USD",
+    "fee_usd": 0.001836075,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 1687700667
+   },
+   {
+    "tx": "0xce1cca43d14380e0d07340297377b277619a5e51c8e77fb37e6eabe96d1111e9",
+    "block": 36655751,
+    "type": "0x0",
+    "kind": "token_transfer",
+    "token": "0x3600000000000000000000000000000000000000",
+    "gas_used": 48950,
+    "effective_gas_price": 40000000000,
+    "l1_fee": 0,
+    "fee_native": 0.001958,
+    "fee_unit": "USD",
+    "fee_usd": 0.001958,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 10950618
+   },
+   {
+    "tx": "0x8e43653dacce61e7ad16a2f3b4cae1ab536286118e55c11c6f1803314962815c",
+    "block": 36654830,
+    "type": "0x2",
+    "kind": "token_transfer",
+    "token": "0x3600000000000000000000000000000000000000",
+    "gas_used": 48962,
+    "effective_gas_price": 25000000000,
+    "l1_fee": 0,
+    "fee_native": 0.00122405,
+    "fee_unit": "USD",
+    "fee_usd": 0.00122405,
+    "sender_visible": true,
+    "receiver_visible": true,
+    "amount_visible": true,
+    "amount_raw": 314000000
+   }
+  ],
+  "errors": [],
+  "raw_examples": [
+   {
+    "tx": {
+     "type": "0x0",
+     "chainId": "0x13b2",
+     "nonce": "0x607",
+     "gasPrice": "0xba43b7400",
+     "gas": "0x6270",
+     "to": "0x58d029e473fc36ed1b7bea1047828a737307b698",
+     "value": "0xf1365813eaa57b",
+     "input": "0x",
+     "r": "0x5c86a45eb0351f0e6fbf638e161d5a105a8ca14375cc69041caac312acb5b295",
+     "s": "0x63467dc08dac3087ba6b58e66ae25d118b691748065897133be648d1d0a03e52",
+     "v": "0x2788",
+     "hash": "0x7a11cb81045878d77ecf0573692fdbb89e9e773ff6cb579ea8789518c57f0e25",
+     "blockHash": "0xa46c242a026292fdb39c3f3b56c79412e906bdbac6a663882a2a92b9361e786b",
+     "blockNumber": "0x22f55c5",
+     "transactionIndex": "0x0",
+     "from": "0xf1c8e029e06b1052b415dfa2f7889157399ee567",
+     "blockTimestamp": "0x6b227984"
+    },
+    "receipt": {
+     "type": "0x0",
+     "status": "0x1",
+     "cumulativeGasUsed": "0x5208",
+     "logs": [
+      {
+       "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x000000000000000000000000f1c8e029e06b1052b415dfa2f7889157399ee567",
+        "0x00000000000000000000000058d029e473fc36ed1b7bea1047828a737307b698"
+       ],
+       "data": "0x00000000000000000000000000000000000000000000000000f1365813eaa57b",
+       "blockHash": "0xa46c242a026292fdb39c3f3b56c79412e906bdbac6a663882a2a92b9361e786b",
+       "blockNumber": "0x22f55c5",
+       "blockTimestamp": "0x6b227984",
+       "transactionHash": "0x7a11cb81045878d77ecf0573692fdbb89e9e773ff6cb579ea8789518c57f0e25",
+       "transactionIndex": "0x0",
+       "logIndex": "0x0",
+       "removed": false
+      }
+     ],
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000002010000000000000000000000400000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000000008000000000000000000004001000000000000000000400000000000000000000000800000000000000000000000000000000000000000",
+     "transactionHash": "0x7a11cb81045878d77ecf0573692fdbb89e9e773ff6cb579ea8789518c57f0e25",
+     "transactionIndex": "0x0",
+     "blockHash": "0xa46c242a026292fdb39c3f3b56c79412e906bdbac6a663882a2a92b9361e786b",
+     "blockNumber": "0x22f55c5",
+     "gasUsed": "0x5208",
+     "effectiveGasPrice": "0xba43b7400",
+     "from": "0xf1c8e029e06b1052b415dfa2f7889157399ee567",
+     "to": "0x58d029e473fc36ed1b7bea1047828a737307b698",
+     "contractAddress": null
+    }
+   },
+   {
+    "tx": {
+     "type": "0x2",
+     "chainId": "0x13b2",
+     "nonce": "0x23",
+     "gas": "0x33450",
+     "maxFeePerGas": "0x18727cda00",
+     "maxPriorityFeePerGas": "0x12a05f200",
+     "to": "0x4e58c1183b91df3708fb5861ff3531dc128e6e11",
+     "value": "0x22181bc3eaa722000",
+     "accessList": [],
+     "input": "0x",
+     "r": "0x82ebbeb6abf36327014e347f1722fb0458a9fea1d6da870826c2244ca647944b",
+     "s": "0x1c6c7bed712e1010d5e88fb2b80d79ade4d83d41a5127015522559593746b009",
+     "yParity": "0x1",
+     "v": "0x1",
+     "hash": "0x704e3341f0abf0ccf8970f1a9e5ecf315a567041d2f590e4c6b29131ff74c56f",
+     "blockHash": "0xc7beebc3e054b5f5e9b18923e946271589147e54521228b1da3b16594f29890e",
+     "blockNumber": "0x22f5548",
+     "transactionIndex": "0x0",
+     "from": "0xd2f8249f38fa2257a8186bf53f04e4455e552881",
+     "gasPrice": "0x5d21dba00",
+     "blockTimestamp": "0x6b227946"
+    },
+    "receipt": {
+     "type": "0x2",
+     "status": "0x1",
+     "cumulativeGasUsed": "0x5208",
+     "logs": [
+      {
+       "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+       "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x000000000000000000000000d2f8249f38fa2257a8186bf53f04e4455e552881",
+        "0x0000000000000000000000004e58c1183b91df3708fb5861ff3531dc128e6e11"
+       ],
+       "data": "0x0000000000000000000000000000000000000000000000022181bc3eaa722000",
+       "blockHash": "0xc7beebc3e054b5f5e9b18923e946271589147e54521228b1da3b16594f29890e",
+       "blockNumber": "0x22f5548",
+       "blockTimestamp": "0x6b227946",
+       "transactionHash": "0x704e3341f0abf0ccf8970f1a9e5ecf315a567041d2f590e4c6b29131ff74c56f",
+       "transactionIndex": "0x0",
+       "logIndex": "0x0",
+       "removed": false
+      }
+     ],
+     "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000008000001000000000000000000000000000000000000000000000000006000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000002000000000008000000000000000000000000000000000011000000400000000000000000000000000000000000000000000000000000000000000000",
+     "transactionHash": "0x704e3341f0abf0ccf8970f1a9e5ecf315a567041d2f590e4c6b29131ff74c56f",
+     "transactionIndex": "0x0",
+     "blockHash": "0xc7beebc3e054b5f5e9b18923e946271589147e54521228b1da3b16594f29890e",
+     "blockNumber": "0x22f5548",
+     "gasUsed": "0x5208",
+     "effectiveGasPrice": "0x5d21dba00",
+     "from": "0xd2f8249f38fa2257a8186bf53f04e4455e552881",
+     "to": "0x4e58c1183b91df3708fb5861ff3531dc128e6e11",
+     "contractAddress": null
+    }
+   }
+  ],
+  "tx_types": {
+   "0x0": 26,
+   "0x2": 398,
+   "0x4": 4
+  },
+  "head_block": 36656642,
+  "log_window": [
+   36654643,
+   36656642
+  ],
+  "scan_window": [
+   36655443,
+   36656642
+  ],
+  "candidates": 428,
+  "rpc_calls": 503,
+  "rpc_failures": 0
+ }
+}
