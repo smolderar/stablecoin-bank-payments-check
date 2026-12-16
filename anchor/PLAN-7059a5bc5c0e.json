@@ -1,0 +1,17 @@
+{
+ "file": "PLAN.md",
+ "sha256": "7059a5bc5c0e5990bc8f1b3eadfc14763c6812c10e54523bf5277dd2baa4c13c",
+ "data_text": "PLAN.md sha256 7059a5bc5c0e5990bc8f1b3eadfc14763c6812c10e54523bf5277dd2baa4c13c",
+ "chain": "Rayls testnet",
+ "chain_id": 7295799,
+ "from": "0xec37113Ab9d56267CD2Eca1A0b3929CBb012fB83",
+ "to": "0xec37113Ab9d56267CD2Eca1A0b3929CBb012fB83",
+ "tx": "0x96bbd53433b9d5db4fc2b5a88cd65a03a97a3260bd97b74decafee325418243b",
+ "explorer": "https://testnet-explorer.rayls.com/tx/0x96bbd53433b9d5db4fc2b5a88cd65a03a97a3260bd97b74decafee325418243b",
+ "submitted_utc": "2026-12-16T08:04:04Z",
+ "block": 28762953,
+ "block_timestamp": 1797408245,
+ "status": 1,
+ "receipt_ms": 1488,
+ "finalized_ms": 1653
+}
