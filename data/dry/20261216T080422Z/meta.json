@@ -1,0 +1,10 @@
+{
+ "mode": "dry",
+ "started_utc": "2026-12-16T08:04:22Z",
+ "watch_seconds": 60,
+ "runner": "GitHub Actions 1000000096",
+ "github_run_id": "49749499111",
+ "commit": "cdcad655fcc71316d02730b6349fe812955aad60",
+ "finished_utc": "2026-12-16T08:08:28Z",
+ "seconds": 246.5
+}
