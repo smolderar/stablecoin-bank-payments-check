@@ -2,7 +2,7 @@ name: anchor plan
 on:
   push:
     branches: [main]
-    paths: ["PLAN.md"]
+    paths: ["PLAN.md", ".github/workflows/anchor.yml"]
 permissions:
   contents: write
 concurrency:
