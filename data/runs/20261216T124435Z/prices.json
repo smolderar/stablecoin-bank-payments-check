@@ -1,0 +1,14 @@
+{
+ "t": 1797425075.555,
+ "source": {
+  "ETH": "api.coinbase.com/v2/prices/ETH-USD/spot",
+  "SOL": "api.coinbase.com/v2/prices/SOL-USD/spot",
+  "XLM": "api.coinbase.com/v2/prices/XLM-USD/spot"
+ },
+ "usd": {
+  "ETH": 1373.935,
+  "SOL": 55.33,
+  "XLM": 0.114726
+ },
+ "errors": []
+}
