@@ -5,6 +5,14 @@ import time
 from common import RPC, http_json, hexint, now
 
 
+def block_time(b):
+    """Block time in seconds; milliseconds where the chain gives them (Tempo timestampMillis, Base timestampMs)."""
+    for k in ("timestampMillis", "timestampMs"):
+        if b.get(k):
+            return hexint(b[k]) / 1000
+    return hexint(b["timestamp"])
+
+
 def evm_watch(name, cfg, window):
     rpc = RPC(cfg["rpc"], name)
     tags, poll = cfg["tags"], cfg["poll"]
@@ -33,7 +41,7 @@ def evm_watch(name, cfg, window):
         t1 = now()
         row = [t0, t1]
         for b in res:
-            row += [hexint(b["number"]), hexint(b["timestamp"])] if b else [None, None]
+            row += [hexint(b["number"]), block_time(b)] if b else [None, None]
         polls.append(row)
         if header_keys is None and res and res[0]:
             header_keys = {k: res[0][k] for k in res[0] if k not in ("logsBloom", "transactions", "uncles", "withdrawals", "extraData")}
@@ -42,7 +50,7 @@ def evm_watch(name, cfg, window):
             if last_fin is not None and fnum > last_fin + 1 and str(last_fin + 1) not in step_oldest:
                 try:
                     b = rpc.call("eth_getBlockByNumber", [hex(last_fin + 1), False], tries=2)
-                    step_oldest[str(last_fin + 1)] = hexint(b["timestamp"])
+                    step_oldest[str(last_fin + 1)] = block_time(b)
                 except Exception as e:
                     errors.append([t0, "oldest: " + str(e)[:160]])
             last_fin = fnum if last_fin is None else max(last_fin, fnum)

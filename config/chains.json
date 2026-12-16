@@ -14,7 +14,7 @@
    "proxy_slots": []},
   "rayls": {"type": "evm", "rpc": ["https://mainnet-rpc.rayls.com/"], "poll": 1, "tags": ["latest", "finalized"],
    "fee_unit": "USD18", "native_transfers": true, "tokens": {"USDr": ["0x0000000000000000000000000000000000000400", 18], "USDC.e": ["0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001", 6]},
-   "log_range": 20000, "scan_blocks": 1500, "blockscout": "https://explorer.rayls.com/api/v2",
+   "log_range": 200000, "scan_blocks": 1500, "blockscout": "https://explorer.rayls.com/api/v2", "blockscout_pages": 10,
    "proxy_slots": ["0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc"]},
   "solana": {"type": "solana", "rpc": ["https://solana-rpc.publicnode.com", "https://api.mainnet-beta.solana.com"], "poll": 1,
    "fee_unit": "SOL", "usdc_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"},

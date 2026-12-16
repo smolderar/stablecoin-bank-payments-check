@@ -107,28 +107,28 @@ def evm_fees(name, cfg, prices, n=20, budget=150):
             b = nums[-1] - 1
         out["scan_window"] = [b + 1, head]
 
-    # 3) Blockscout lists (coin and token transfers) as an extra source of candidates (low-traffic chains)
+    # 3) Blockscout recent transactions (pages of 50) as an extra source of candidates (low-traffic chains)
     if cfg.get("blockscout") and len(cand) + len(found_native) < n:
         out["blockscout_types"] = {}
-        for typ in ("coin_transfer", "token_transfer"):
-            params = f"filter=validated&type={typ}"
-            for _page in range(4):
-                try:
-                    r = http_json(cfg["blockscout"] + "/transactions?" + params)
-                except Exception as e:
-                    out["errors"].append(f"blockscout {typ}: {str(e)[:160]}")
-                    break
-                for it in r.get("items", []):
-                    for tt in it.get("transaction_types") or it.get("tx_types") or []:
-                        out["blockscout_types"][tt] = out["blockscout_types"].get(tt, 0) + 1
-                    h = it.get("hash")
-                    if h and h not in seen and it.get("status") == "ok":
-                        seen.add(h)
-                        cand.append(h)
-                nxt = r.get("next_page_params")
-                if not nxt or len(cand) >= 6 * n:
-                    break
-                params = f"filter=validated&type={typ}&" + "&".join(f"{k}={v}" for k, v in nxt.items() if v is not None)
+        params = "filter=validated"
+        for _page in range(cfg.get("blockscout_pages", 10)):
+            try:
+                r = http_json(cfg["blockscout"] + "/transactions?" + params)
+            except Exception as e:
+                out["errors"].append(f"blockscout: {str(e)[:160]}")
+                break
+            for it in r.get("items", []):
+                types = it.get("transaction_types") or it.get("tx_types") or []
+                for tt in types:
+                    out["blockscout_types"][tt] = out["blockscout_types"].get(tt, 0) + 1
+                h = it.get("hash")
+                if h and h not in seen and it.get("status") == "ok" and ("coin_transfer" in types or "token_transfer" in types):
+                    seen.add(h)
+                    cand.append(h)
+            nxt = r.get("next_page_params")
+            if not nxt or len(cand) >= 6 * n:
+                break
+            params = "filter=validated&" + "&".join(f"{k}={v}" for k, v in nxt.items() if v is not None)
         out["blockscout_used"] = True
 
     # 4) check each candidate: direct transfer, success, fee
@@ -188,7 +188,7 @@ def solana_fees(name, cfg, prices, n=20, budget=150):
             continue
         try:
             time.sleep(0.35)
-            tx = rpc.call("getTransaction", [s["signature"], {"encoding": "jsonParsed", "maxSupportedTransactionVersion": 0, "commitment": "finalized"}])
+            tx = rpc.call("getTransaction", [s["signature"], {"encoding": "jsonParsed", "maxSupportedTransactionVersion": 1, "commitment": "finalized"}])
             if not tx or tx["meta"].get("err") is not None:
                 continue
             ixs = tx["transaction"]["message"]["instructions"]

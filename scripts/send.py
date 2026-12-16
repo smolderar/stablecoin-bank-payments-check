@@ -91,6 +91,9 @@ def wait_receipt_and_final(rpc, h, t_submit, final_timeout):
     try:
         blk = rpc.call("eth_getBlockByNumber", [rc["blockNumber"], False])
         rec["block_timestamp"] = hexint(blk["timestamp"])
+        for k in ("timestampMillis", "timestampMs"):
+            if blk.get(k):
+                rec["block_timestamp_ms"] = hexint(blk[k])
     except Exception as e:
         rec["block_error"] = str(e)[:120]
     # finality: first moment the finalized block number reaches the receipt's block
