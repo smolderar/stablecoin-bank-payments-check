@@ -1,0 +1,345 @@
+{
+ "solana": {
+  "chain": "solana",
+  "t": 1797489797.247,
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+  "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+  "mintAuthority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+  "decimals": 6,
+  "extensions": null
+ },
+ "stellar": {
+  "chain": "stellar",
+  "t": 1797489797.924,
+  "issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+  "account_flags": {
+   "auth_required": false,
+   "auth_revocable": true,
+   "auth_immutable": false,
+   "auth_clawback_enabled": false
+  },
+  "home_domain": "circle.com",
+  "asset_flags": {
+   "auth_required": false,
+   "auth_revocable": true,
+   "auth_immutable": false,
+   "auth_clawback_enabled": false
+  }
+ },
+ "arc": {
+  "chain": "arc",
+  "t": 1797489797.109,
+  "tokens": {
+   "USDC": {
+    "address": "0x3600000000000000000000000000000000000000",
+    "views": {
+     "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "blacklister()": "0x0000000000000000000000002a2b7ff330f15f9a8c52af5fec27d775f5138467",
+     "pauser()": "0x00000000000000000000000051fa31e029abf0ce307bca9ee6bf48aed6345212",
+     "masterMinter()": "0x0000000000000000000000005a6e6899ad7387ee1aae23041e3eb29ba11140e3",
+     "owner()": "0x000000000000000000000000f5a5658b55983e2aa037cac7a8431b510e8a97f4",
+     "transferPolicyId()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+     "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553444300000000000000000000000000000000000000000000000000000000",
+     "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+     "totalSupply()": "0x00000000000000000000000000000000000000000000000000069c75fe949737",
+     "PAUSE_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+     "ISSUER_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+     "BURN_BLOCKED_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}"
+    },
+    "code_bytes": 1798,
+    "functions_in_code": {
+     "blacklist(address)": false,
+     "pause()": false,
+     "unpause()": false,
+     "freeze(address)": false,
+     "freezeAccount(address)": false,
+     "burnBlocked(address,uint256)": false,
+     "changeTransferPolicyId(uint64)": false
+    },
+    "implementation": {}
+   }
+  },
+  "errors": []
+ },
+ "base": {
+  "chain": "base",
+  "t": 1797489797.109,
+  "tokens": {
+   "USDC": {
+    "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "views": {
+     "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "blacklister()": "0x0000000000000000000000001f2e3a640175d20ac31ed523b6733b977173e277",
+     "pauser()": "0x000000000000000000000000d3571b3bc51cecff49194ad67afffc648d5e07b4",
+     "masterMinter()": "0x0000000000000000000000002230393edad0299b7e7b59f20aa856cd1bed52e1",
+     "owner()": "0x0000000000000000000000003abd6f64a422225e61e435bae41db12096106df7",
+     "transferPolicyId()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+     "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553444300000000000000000000000000000000000000000000000000000000",
+     "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+     "totalSupply()": "0x000000000000000000000000000000000000000000000000000eaac7ffe54ef5",
+     "PAUSE_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+     "ISSUER_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+     "BURN_BLOCKED_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}"
+    },
+    "code_bytes": 1852,
+    "functions_in_code": {
+     "blacklist(address)": false,
+     "pause()": false,
+     "unpause()": false,
+     "freeze(address)": false,
+     "freezeAccount(address)": false,
+     "burnBlocked(address,uint256)": false,
+     "changeTransferPolicyId(uint64)": false
+    },
+    "implementation": {
+     "0x2ce6311ddae708829bc0784c967b7d77d19fd779": {
+      "slot": "0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3",
+      "code_bytes": 23464,
+      "functions_in_code": {
+       "blacklist(address)": true,
+       "pause()": true,
+       "unpause()": true,
+       "freeze(address)": false,
+       "freezeAccount(address)": false,
+       "burnBlocked(address,uint256)": false,
+       "changeTransferPolicyId(uint64)": false
+      }
+     }
+    }
+   }
+  },
+  "errors": []
+ },
+ "ethereum": {
+  "chain": "ethereum",
+  "t": 1797489797.108,
+  "tokens": {
+   "USDC": {
+    "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "views": {
+     "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "blacklister()": "0x0000000000000000000000000a06be16275b95a7d2567fbdae118b36c7da78f9",
+     "pauser()": "0x0000000000000000000000004914f61d25e5c567143774b76edbf4d5109a8566",
+     "masterMinter()": "0x000000000000000000000000e982615d461dd5cd06575bbea87624fda4e3de17",
+     "owner()": "0x000000000000000000000000fcb19e6a322b27c06842a71e8c725399f049ae3a",
+     "transferPolicyId()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0x\"}",
+     "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553444300000000000000000000000000000000000000000000000000000000",
+     "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+     "totalSupply()": "0x00000000000000000000000000000000000000000000000000a5deaf083f4a75",
+     "PAUSE_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0x\"}",
+     "ISSUER_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0x\"}",
+     "BURN_BLOCKED_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0x\"}"
+    },
+    "code_bytes": 2186,
+    "functions_in_code": {
+     "blacklist(address)": false,
+     "pause()": false,
+     "unpause()": false,
+     "freeze(address)": false,
+     "freezeAccount(address)": false,
+     "burnBlocked(address,uint256)": false,
+     "changeTransferPolicyId(uint64)": false
+    },
+    "implementation": {
+     "0x43506849d7c04f9138d1a2050bbf3a0c054402dd": {
+      "slot": "0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3",
+      "code_bytes": 23464,
+      "functions_in_code": {
+       "blacklist(address)": true,
+       "pause()": true,
+       "unpause()": true,
+       "freeze(address)": false,
+       "freezeAccount(address)": false,
+       "burnBlocked(address,uint256)": false,
+       "changeTransferPolicyId(uint64)": false
+      }
+     }
+    }
+   }
+  },
+  "errors": []
+ },
+ "rayls": {
+  "chain": "rayls",
+  "t": 1797489797.112,
+  "tokens": {
+   "USDr": {
+    "address": "0x0000000000000000000000000000000000000400",
+    "views": {
+     "paused()": "error: {\"code\": -32003, \"message\": \"EVM error: PrecompileError\"}",
+     "blacklister()": "error: {\"code\": -32003, \"message\": \"EVM error: PrecompileError\"}",
+     "pauser()": "error: {\"code\": -32003, \"message\": \"EVM error: PrecompileError\"}",
+     "masterMinter()": "error: {\"code\": -32003, \"message\": \"EVM error: PrecompileError\"}",
+     "owner()": "error: {\"code\": -32003, \"message\": \"EVM error: PrecompileError\"}",
+     "transferPolicyId()": "error: {\"code\": -32003, \"message\": \"EVM error: PrecompileError\"}",
+     "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553447200000000000000000000000000000000000000000000000000000000",
+     "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000012",
+     "totalSupply()": "0x00000000000000000000000000000000000000000000050f9830514c07a95079",
+     "PAUSE_ROLE()": "error: {\"code\": -32003, \"message\": \"EVM error: PrecompileError\"}",
+     "ISSUER_ROLE()": "error: {\"code\": -32003, \"message\": \"EVM error: PrecompileError\"}",
+     "BURN_BLOCKED_ROLE()": "error: {\"code\": -32003, \"message\": \"EVM error: PrecompileError\"}"
+    },
+    "code_bytes": 1,
+    "functions_in_code": {
+     "blacklist(address)": false,
+     "pause()": false,
+     "unpause()": false,
+     "freeze(address)": false,
+     "freezeAccount(address)": false,
+     "burnBlocked(address,uint256)": false,
+     "changeTransferPolicyId(uint64)": false
+    },
+    "implementation": {}
+   },
+   "USDC.e": {
+    "address": "0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001",
+    "views": {
+     "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "blacklister()": "0x00000000000000000000000044143b3de2f977b92c054c6f32fdbd3b3cb74120",
+     "pauser()": "0x00000000000000000000000044143b3de2f977b92c054c6f32fdbd3b3cb74120",
+     "masterMinter()": "0x00000000000000000000000044143b3de2f977b92c054c6f32fdbd3b3cb74120",
+     "owner()": "0x00000000000000000000000044143b3de2f977b92c054c6f32fdbd3b3cb74120",
+     "transferPolicyId()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+     "symbol()": "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000006555344432e650000000000000000000000000000000000000000000000000000",
+     "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+     "totalSupply()": "0x00000000000000000000000000000000000000000000000000000005d5b8034c",
+     "PAUSE_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+     "ISSUER_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+     "BURN_BLOCKED_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}"
+    },
+    "code_bytes": 1798,
+    "functions_in_code": {
+     "blacklist(address)": false,
+     "pause()": false,
+     "unpause()": false,
+     "freeze(address)": false,
+     "freezeAccount(address)": false,
+     "burnBlocked(address,uint256)": false,
+     "changeTransferPolicyId(uint64)": false
+    },
+    "implementation": {}
+   }
+  },
+  "errors": []
+ },
+ "tempo": {
+  "chain": "tempo",
+  "t": 1797489821.351,
+  "tokens": {
+   "pathUSD": {
+    "address": "0x20c0000000000000000000000000000000000000",
+    "views": {
+     "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "blacklister()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69abd102430000000000000000000000000000000000000000000000000",
+     "pauser()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a9fd0506d000000000000000000000000000000000000000000000000",
+     "masterMinter()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a35d99f35000000000000000000000000000000000000000000000000",
+     "owner()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a8da5cb5b000000000000000000000000000000000000000000000000",
+     "transferPolicyId()": "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000077061746855534400000000000000000000000000000000000000000000000000",
+     "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+     "totalSupply()": "0x000000000000000000000000000000000000000000000000000001f1b40c530c",
+     "PAUSE_ROLE()": "0x139c2898040ef16910dc9f44dc697df79363da767d8bc92f2e310312b816e46d",
+     "ISSUER_ROLE()": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+     "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb349eab611f5d1168acd4303574993f8cdc98b1cd18c41cae"
+    },
+    "code_bytes": 1,
+    "functions_in_code": {
+     "blacklist(address)": false,
+     "pause()": false,
+     "unpause()": false,
+     "freeze(address)": false,
+     "freezeAccount(address)": false,
+     "burnBlocked(address,uint256)": false,
+     "changeTransferPolicyId(uint64)": false
+    },
+    "implementation": {}
+   },
+   "0x20c0000000000000000000006a37da5c996874be": {
+    "address": "0x20c0000000000000000000006a37da5c996874be",
+    "views": {
+     "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "blacklister()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69abd102430000000000000000000000000000000000000000000000000",
+     "pauser()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a9fd0506d000000000000000000000000000000000000000000000000",
+     "masterMinter()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a35d99f35000000000000000000000000000000000000000000000000",
+     "owner()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a8da5cb5b000000000000000000000000000000000000000000000000",
+     "transferPolicyId()": "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000044f55534400000000000000000000000000000000000000000000000000000000",
+     "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+     "totalSupply()": "0x000000000000000000000000000000000000000000000000000294a6fe0f9f60",
+     "PAUSE_ROLE()": "0x139c2898040ef16910dc9f44dc697df79363da767d8bc92f2e310312b816e46d",
+     "ISSUER_ROLE()": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+     "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb349eab611f5d1168acd4303574993f8cdc98b1cd18c41cae"
+    },
+    "code_bytes": 1,
+    "functions_in_code": {
+     "blacklist(address)": false,
+     "pause()": false,
+     "unpause()": false,
+     "freeze(address)": false,
+     "freezeAccount(address)": false,
+     "burnBlocked(address,uint256)": false,
+     "changeTransferPolicyId(uint64)": false
+    },
+    "implementation": {}
+   },
+   "0x20c0000000000000000000006fd9a167923ba194": {
+    "address": "0x20c0000000000000000000006fd9a167923ba194",
+    "views": {
+     "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "blacklister()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69abd102430000000000000000000000000000000000000000000000000",
+     "pauser()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a9fd0506d000000000000000000000000000000000000000000000000",
+     "masterMinter()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a35d99f35000000000000000000000000000000000000000000000000",
+     "owner()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a8da5cb5b000000000000000000000000000000000000000000000000",
+     "transferPolicyId()": "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "symbol()": "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000005444c555344000000000000000000000000000000000000000000000000000000",
+     "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+     "totalSupply()": "0x000000000000000000000000000000000000000000000000000003a22b871124",
+     "PAUSE_ROLE()": "0x139c2898040ef16910dc9f44dc697df79363da767d8bc92f2e310312b816e46d",
+     "ISSUER_ROLE()": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+     "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb349eab611f5d1168acd4303574993f8cdc98b1cd18c41cae"
+    },
+    "code_bytes": 1,
+    "functions_in_code": {
+     "blacklist(address)": false,
+     "pause()": false,
+     "unpause()": false,
+     "freeze(address)": false,
+     "freezeAccount(address)": false,
+     "burnBlocked(address,uint256)": false,
+     "changeTransferPolicyId(uint64)": false
+    },
+    "implementation": {}
+   },
+   "0x20c000000000000000000000b9537d11c60e8b50": {
+    "address": "0x20c000000000000000000000b9537d11c60e8b50",
+    "views": {
+     "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "blacklister()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69abd102430000000000000000000000000000000000000000000000000",
+     "pauser()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a9fd0506d000000000000000000000000000000000000000000000000",
+     "masterMinter()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a35d99f35000000000000000000000000000000000000000000000000",
+     "owner()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a8da5cb5b000000000000000000000000000000000000000000000000",
+     "transferPolicyId()": "0x0000000000000000000000000000000000000000000000000000000000000001",
+     "symbol()": "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000006555344432e650000000000000000000000000000000000000000000000000000",
+     "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+     "totalSupply()": "0x00000000000000000000000000000000000000000000000000001b9d2897c37b",
+     "PAUSE_ROLE()": "0x139c2898040ef16910dc9f44dc697df79363da767d8bc92f2e310312b816e46d",
+     "ISSUER_ROLE()": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+     "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb349eab611f5d1168acd4303574993f8cdc98b1cd18c41cae"
+    },
+    "code_bytes": 1,
+    "functions_in_code": {
+     "blacklist(address)": false,
+     "pause()": false,
+     "unpause()": false,
+     "freeze(address)": false,
+     "freezeAccount(address)": false,
+     "burnBlocked(address,uint256)": false,
+     "changeTransferPolicyId(uint64)": false
+    },
+    "implementation": {}
+   }
+  },
+  "errors": []
+ }
+}
