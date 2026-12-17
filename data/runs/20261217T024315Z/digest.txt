@@ -1,0 +1,100 @@
+prices {'ETH': 1391.14, 'SOL': 55.29, 'XLM': 0.114162} errors=[]
+== FEES
+tempo: n=20 cand=336 logwin=[54221837, 54222336] scanwin=None bs=None types={'0x76': 27, '0x2': 3} skip_ns=None fatal=None
+   fee_usd med=2.4e-05 min=2.3958e-05 max=6.05664e-05 gas_med=39954.0 price_med=600000000.0 kinds=['token_transfer'] vis=True
+   tx keys: ['aaAuthorizationList', 'accessList', 'blockHash', 'blockNumber', 'blockTimestamp', 'calls', 'chainId', 'feePayerSignature', 'feeToken', 'from', 'gas', 'gasPrice', 'hash', 'keyAuthorization', 'maxFeePerGas', 'maxPriorityFeePerGas', 'nonce', 'nonceKey', 'signature', 'transactionIndex', 'type', 'validAfter', 'validBefore']
+   rc: {'type': '0x76', 'status': '0x1', 'cumulativeGasUsed': '0x9c06', 'transactionHash': '0xf8fd0f4e7c373a6eff0daf8b5ac3b870bf2460254edd88ee7fba07a01cc019ab', 'transactionIndex': '0x0', 'blockHash': '0xc03eca4a908d5299e839ea788ca3ceaf9f7a8dc24980abf45aefb177355a2bc5', 'blockNumber': '0x33b5e00', 'gasUsed': '0x9c06', 'effectiveGasPrice': '0x23c34600', 'from': '0x55da623ac848d6d53f2fc87debd8829994d3019b', 'to': '0x20c000000000000000000000b9537d11c60e8b50', 'contractAddress': None, 'feeToken': '0x20c0000000000000000000000000000000000000', 'feePayer': '0x55da623ac848d6d53f2fc87debd8829994d3019b'}
+   log 0x20c000000000000000000000b9537d11c60e8b50 t0=0xddf252ad topics=3 data=0x0000000000000000000000000000000000000000000000000000000000989680
+   log 0x20c0000000000000000000000000000000000000 t0=0xddf252ad topics=3 data=0x0000000000000000000000000000000000000000000000000000000000000018
+ethereum: n=20 cand=670 logwin=[26647125, 26647144] scanwin=None bs=None types={'0x2': 37, '0x4': 3, '0x0': 1} skip_ns=None fatal=None
+   fee_usd med=0.010321 min=0.006403015340213634 max=0.20475818050105432 gas_med=57442.0 price_med=123613793.5 kinds=['token_transfer'] vis=True
+stellar: n=20 cand=None logwin=None scanwin=None bs=None types=None skip_ns=None fatal=None
+   fee_usd med=2e-06 min=1.1416200000000001e-06 max=3.42486e-06 gas_med=None price_med=None kinds=['payment'] vis=True
+rayls: n=1 cand=40 logwin=[16418546, 16618545] scanwin=[16617046, 16618545] bs=None types={'0x0': 37, '0x2': 3} skip_ns=None fatal=None
+   fee_usd med=0.001008 min=0.001008 max=0.001008 gas_med=21000 price_med=48000000000 kinds=['native_transfer'] vis=True
+   tx keys: ['blockHash', 'blockNumber', 'chainId', 'from', 'gas', 'gasPrice', 'hash', 'input', 'nonce', 'r', 's', 'to', 'transactionIndex', 'type', 'v', 'value']
+   rc: {'type': '0x0', 'status': '0x1', 'cumulativeGasUsed': '0x5208', 'transactionHash': '0x802d3b4f25b1003450ebd41fd8225312bf5370c1960635aa3f76404a53d33713', 'transactionIndex': '0x0', 'blockHash': '0xf43c1a82485c7fda29880425c43bc6e2260a9eaf5cf17f0aad33475c1d0a7b29', 'blockNumber': '0xfc4544', 'gasUsed': '0x5208', 'effectiveGasPrice': '0xb2d05e000', 'from': '0x5bb7dd6a6eb4a440d6c70e1165243190295e290b', 'to': '0x96f541e006f83d30e351b2aa47650a26eee95340', 'contractAddress': None}
+   log 0x0000000000000000000000000000000000000400 t0=0xddf252ad topics=3 data=0x0000000000000000000000000000000000000000000000004563918244f40000
+base: n=20 cand=674 logwin=[71424953, 71425102] scanwin=None bs=None types={'0x2': 300, '0x0': 18, '0x4': 2} skip_ns=None fatal=None
+   fee_usd med=0.000606 min=0.0003373079521113169 max=0.06301470454939725 gas_med=42665.0 price_med=9990200.0 kinds=['token_transfer'] vis=True
+solana: n=3 cand=None logwin=None scanwin=None bs=None types=None skip_ns=44 fatal=None
+   fee_usd med=0.000553 min=0.000281979 max=0.0226689 gas_med=None price_med=None kinds=['transferChecked'] vis=True
+arc: n=10 cand=506 logwin=[36762484, 36764483] scanwin=[36763284, 36764483] bs=None types={'0x0': 23, '0x2': 480, '0x4': 3} skip_ns=None fatal=None
+   fee_usd med=0.000945 min=0.0004200021 max=0.00195848 gas_med=21000.0 price_med=40000000000.0 kinds=['native_transfer', 'token_transfer'] vis=True
+   tx keys: ['blockHash', 'blockNumber', 'blockTimestamp', 'chainId', 'from', 'gas', 'gasPrice', 'hash', 'input', 'nonce', 'r', 's', 'to', 'transactionIndex', 'type', 'v', 'value']
+   rc: {'type': '0x0', 'status': '0x1', 'cumulativeGasUsed': '0x5208', 'transactionHash': '0x7355f1f9a4f4d8ce3b0ed462d5985f90a4931cdd2b28c62be9bcf9f358ff5729', 'transactionIndex': '0x0', 'blockHash': '0xb14678935c061d7ff1d7fb52dc007679856c75c0cde421b6d7cc7c3fd3dbdd93', 'blockNumber': '0x230fafd', 'gasUsed': '0x5208', 'effectiveGasPrice': '0xba43b7400', 'from': '0x1b805874b0d15b0e07b9caf743a3fdf8b43976d6', 'to': '0xdeb0ccf0d3e218da69a4107514892322a2a9f77b', 'contractAddress': None}
+   log 0xfffffffffffffffffffffffffffffffffffffffe t0=0xddf252ad topics=3 data=0x0000000000000000000000000000000000000000000000000154acda02ebf697
+== WATCH
+ethereum: polls=300 errors=0 rtt_med=0.047 cols=['t_request', 't_response', 'latest_number', 'latest_timestamp', 'safe_number', 'safe_timestamp', 'finalized_number', 'finalized_timestamp']
+   first=[1797475395.64, 1797475395.702, 26647144, 1797475391, 26647082, 1797474647, 26647050, 1797474263]
+   last=[1797476292.64, 1797476292.691, 26647218, 1797476279, 26647178, 1797475799, 26647146, 1797475415]
+   fin==latest 0/300 lag_blocks med=77.0 max=95 distinct_fin=4 newest_delay med=769.69 max=769.69 n=3 oldest={"26647051": 1797474275, "26647083": 1797474659, "26647115": 1797475043}
+   header keys: ['baseFeePerGas', 'blobGasUsed', 'difficulty', 'excessBlobGas', 'gasLimit', 'gasUsed', 'hash', 'miner', 'mixHash', 'nonce', 'number', 'parentBeaconBlockRoot', 'parentHash', 'receiptsRoot', 'requestsHash', 'sha3Uncles', 'size', 'stateRoot', 'timestamp', 'transactionsRoot', 'withdrawalsRoot']
+   header ts-like: {'timestamp': '0x6b234c3f'}
+base: polls=450 errors=0 rtt_med=0.041 cols=['t_request', 't_response', 'latest_number', 'latest_timestamp', 'safe_number', 'safe_timestamp', 'finalized_number', 'finalized_timestamp']
+   first=[1797475395.642, 1797475395.933, 71425102, 1797475396.0, 71424908, 1797475357.2, 71419299, 1797474235.4]
+   last=[1797476293.643, 1797476293.682, 71429591, 1797476293.8, 71429466, 1797476268.8, 71425113, 1797475398.2]
+   fin==latest 0/450 lag_blocks med=4975 max=6032 distinct_fin=5 newest_delay med=813.48 max=815.08 n=3 oldest={"71419300": 1797474235.6, "71421277": 1797474631.0, "71423186": 1797475012.8}
+   header keys: ['baseFeePerGas', 'blobGasUsed', 'difficulty', 'excessBlobGas', 'gasLimit', 'gasUsed', 'hash', 'miner', 'mixHash', 'nonce', 'number', 'parentBeaconBlockRoot', 'parentHash', 'receiptsRoot', 'requestsHash', 'sha3Uncles', 'size', 'stateRoot', 'timestamp', 'timestampMs', 'transactionsRoot', 'withdrawalsRoot']
+   header ts-like: {'timestamp': '0x6b234c44', 'timestampMs': '0x1a281e1e9a0'}
+tempo: polls=900 errors=0 rtt_med=0.051 cols=['t_request', 't_response', 'latest_number', 'latest_timestamp', 'finalized_number', 'finalized_timestamp']
+   first=[1797475395.644, 1797475395.709, 54222336, 1797475394.612, 54222336, 1797475394.612]
+   last=[1797476294.645, 1797476294.695, 54224013, 1797476294.075, 54224013, 1797476294.075]
+   fin==latest 900/900 lag_blocks med=0.0 max=0 distinct_fin=900 newest_delay med=0.85 max=1.24 n=899 oldest={"54222337": 1797475395.143, "54222339": 1797475396.192, "54222341": 1797475397.249, "5422...
+   header keys: ['baseFeePerGas', 'blobGasUsed', 'consensusContext', 'difficulty', 'excessBlobGas', 'gasLimit', 'gasUsed', 'hash', 'mainBlockGeneralGasLimit', 'miner', 'mixHash', 'nonce', 'number', 'parentBeaconBlockRoot', 'parentHash', 'receiptsRoot', 'requestsHash', 'sha3Uncles', 'sharedGasLimit', 'size', 'stateRoot', 'timestamp', 'timestampMillis', 'timestampMillisPart', 'transactionsRoot', 'withdrawalsRoot']
+   header ts-like: {'timestampMillisPart': '0x264', 'timestamp': '0x6b234c42', 'timestampMillis': '0x1a281e1e434'}
+arc: polls=900 errors=0 rtt_med=0.052 cols=['t_request', 't_response', 'latest_number', 'latest_timestamp', 'finalized_number', 'finalized_timestamp']
+   first=[1797475395.644, 1797475395.781, 36764483, 1797475395, 36764483, 1797475395]
+   last=[1797476294.649, 1797476294.707, 36766280, 1797476294, 36766280, 1797476294]
+   fin==latest 859/900 lag_blocks med=0 max=2 distinct_fin=898 newest_delay med=0.7 max=1.7 n=896 oldest={"36764485": 1797475396, "36764493": 1797475400, "36764495": 1797475401, "36764497": 17974...
+   header keys: ['baseFeePerGas', 'blobGasUsed', 'difficulty', 'excessBlobGas', 'gasLimit', 'gasUsed', 'hash', 'miner', 'mixHash', 'nonce', 'number', 'parentBeaconBlockRoot', 'parentHash', 'receiptsRoot', 'requestsHash', 'sha3Uncles', 'size', 'stateRoot', 'timestamp', 'transactionsRoot', 'withdrawalsRoot']
+   header ts-like: {'timestamp': '0x6b234c43'}
+stellar: polls=900 errors=0 rtt_med=0.039 cols=['t_request', 't_response', 'ledger', 'closed_at_ts', 'closed_at']
+   first=[1797475395.646, 1797475396.029, 66036814, 1797475391, '2026-12-17T02:43:11Z']
+   last=[1797476294.65, 1797476294.683, 66036994, 1797476291, '2026-12-17T02:58:11Z']
+   ledgers 66036814..66036994 lag_first_seen med=5.684
+rayls: polls=900 errors=0 rtt_med=0.065 cols=['t_request', 't_response', 'latest_number', 'latest_timestamp', 'finalized_number', 'finalized_timestamp']
+   first=[1797475395.645, 1797475395.783, 16618545, 1797475394, 16618545, 1797475394]
+   last=[1797476294.651, 1797476294.711, 16619238, 1797476292, 16619238, 1797476292]
+   fin==latest 900/900 lag_blocks med=0.0 max=0 distinct_fin=685 newest_delay med=2.71 max=3.71 n=684 oldest={"16618565": 1797475419, "16618583": 1797475443, "16618637": 1797475512, "16618692": 17974...
+   header keys: ['baseFeePerGas', 'blobGasUsed', 'difficulty', 'excessBlobGas', 'gasLimit', 'gasUsed', 'hash', 'miner', 'mixHash', 'nonce', 'number', 'parentBeaconBlockRoot', 'parentHash', 'receiptsRoot', 'requestsHash', 'sha3Uncles', 'size', 'stateRoot', 'timestamp', 'transactionsRoot', 'withdrawalsRoot']
+   header ts-like: {'timestamp': '0x6b234c42'}
+solana: polls=900 errors=2 rtt_med=0.043 cols=['t_request', 't_response', 'processed_slot', 'confirmed_slot', 'finalized_slot']
+   first=[1797475395.645, 1797475395.701, 482441777, 482441776, 482441776]
+   last=[1797476294.653, 1797476294.695, 482445958, 482445957, 482445957]
+   processed-finalized slots med=1.0 max=2; processed-confirmed med=1.0
+   blocktimes: [[1797475395.758, "confirmed", 482441776, 1797475395], [1797475395.807, "finalized", 482441776, 1797475395], [1797475411.731, "confirmed", 482441849, 1797475411], [1797475411.77, "finalized", 482441849, 1797475411]]
+   err: [1797475691.647, "blocktime: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"]
+   err: [1797476096.653, "blocktime: {\"code\": -32004, \"message\": \"Block not available for slot 482445032\"}"]
+== SENDS
+arc_testnet: {"tx": "0x0544b2207a144e07b37904f0f232f1890a980f7ec9697a17e6168c1d37ce7baa", "skipped": null, "error": null, "receipt_ms": 648, "finalized_ms": 1115, "finalized_error": null, "gas_used": 21000, "effective_gas_price": 25000000000, "l1_fee": 0, "fee_native": 0.000525, "block": 77735052, "base_fee": 20000000000, "gas_price": null, "native_balance_before": 39800025000000000000, "token_balance_before": null, "send_ack_ms": 59}
+rayls_testnet: {"tx": "0xad2c47edd5b9054327f223352cb49feedbf9800eba7641b413a87b822bb2686f", "skipped": null, "error": null, "receipt_ms": 1460, "finalized_ms": 1702, "finalized_error": null, "gas_used": 21000, "effective_gas_price": 48000000001, "l1_fee": 0, "fee_native": 0.001008000000021, "block": 28885724, "base_fee": 48000000000, "gas_price": null, "native_balance_before": 42817950303998985116, "token_balance_before": null, "send_ack_ms": 138}
+sepolia: {"tx": "0x823343dc845e85a58e35dc5c8f64f1310f2d138a6cf0032524f6fb1fc069d695", "skipped": null, "error": null, "receipt_ms": 8853, "finalized_ms": 1054829, "finalized_error": null, "gas_used": 53847, "effective_gas_price": 28, "l1_fee": 0, "fee_native": 1.507716e-12, "block": 12353380, "base_fee": 26, "gas_price": null, "native_balance_before": 49998520180950620, "token_balance_before": 19810000, "send_ack_ms": 41}
+base_sepolia: {"tx": "0x0db1f93cc5f46ee9038545442d5533ac9eb342304c640cbcfe6d07f05f0b343e", "skipped": null, "error": null, "receipt_ms": 325, "finalized_ms": 1144132, "finalized_error": null, "gas_used": 45047, "effective_gas_price": 6000000, "l1_fee": 23749678849, "fee_native": 2.94031678849e-07, "block": 72767641, "base_fee": 5000000, "gas_price": null, "native_balance_before": 493432410025199, "token_balance_before": 19810000, "send_ack_ms": 50}
+== CONTROLS
+solana: {"chain": "solana", "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA", "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar", "mintAuthority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG", "decimals": 6, "extensions": null}
+stellar: {"chain": "stellar", "issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN", "account_flags": {"auth_required": false, "auth_revocable": true, "auth_immutable": false, "auth_clawback_enabled": false}, "home_domain": "circle.com", "asset_flags": {"auth_required": false, "auth_revocable": true, "auth_immutable": false, "auth_clawback_enabled": false}}
+ethereum/USDC 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48 code=2186 fic=[] impl={'0x43506849d7c04f9138d1a2050bbf3a0c054402dd': ['blacklist(address)', 'pause()', 'unpause()']}
+   views ok={"paused()": "0x000000000000000000..00000000", "blacklister()": "0x000000000000000000..c7da78f9", "pauser()": "0x000000000000000000..109a8566", "masterMinter()": "0x000000000000000000..a4e3de17", "owner()": "0x000000000000000000..f049ae3a", "symbol()": "0x000000000000000000..00000000", "decimals()": "0x000000000000000000..00000006", "totalSupply()": "0x000000000000000000..5792029f"}
+   views error=['transferPolicyId()', 'PAUSE_ROLE()', 'ISSUER_ROLE()', 'BURN_BLOCKED_ROLE()'] first_err=error: {"code": 3, "message": "execution reverted", "data": "0x"}
+arc/USDC 0x3600000000000000000000000000000000000000 code=1798 fic=[] impl={}
+   views ok={"paused()": "0x000000000000000000..00000000", "blacklister()": "0x000000000000000000..f5138467", "pauser()": "0x000000000000000000..d6345212", "masterMinter()": "0x000000000000000000..a11140e3", "owner()": "0x000000000000000000..0e8a97f4", "symbol()": "0x000000000000000000..00000000", "decimals()": "0x000000000000000000..00000006", "totalSupply()": "0x000000000000000000..9efa3c11"}
+   views error=['transferPolicyId()', 'PAUSE_ROLE()', 'ISSUER_ROLE()', 'BURN_BLOCKED_ROLE()'] first_err=error: {"code": 3, "message": "execution reverted"}
+base/USDC 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 code=1852 fic=[] impl={'0x2ce6311ddae708829bc0784c967b7d77d19fd779': ['blacklist(address)', 'pause()', 'unpause()']}
+   views ok={"paused()": "0x000000000000000000..00000000", "blacklister()": "0x000000000000000000..7173e277", "pauser()": "0x000000000000000000..8d5e07b4", "masterMinter()": "0x000000000000000000..1bed52e1", "owner()": "0x000000000000000000..96106df7", "symbol()": "0x000000000000000000..00000000", "decimals()": "0x000000000000000000..00000006", "totalSupply()": "0x000000000000000000..390123f0"}
+   views error=['transferPolicyId()', 'PAUSE_ROLE()', 'ISSUER_ROLE()', 'BURN_BLOCKED_ROLE()'] first_err=error: {"code": 3, "message": "execution reverted"}
+rayls/USDr 0x0000000000000000000000000000000000000400 code=1 fic=[] impl={}
+   views ok={"symbol()": "0x000000000000000000..00000000", "decimals()": "0x000000000000000000..00000012", "totalSupply()": "0x000000000000000000..07a95079"}
+   views error=['paused()', 'blacklister()', 'pauser()', 'masterMinter()', 'owner()', 'transferPolicyId()', 'PAUSE_ROLE()', 'ISSUER_ROLE()', 'BURN_BLOCKED_ROLE()'] first_err=error: {"code": -32003, "message": "EVM error: PrecompileError"}
+rayls/USDC.e 0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001 code=1798 fic=[] impl={}
+   views ok={"paused()": "0x000000000000000000..00000000", "blacklister()": "0x000000000000000000..3cb74120", "pauser()": "0x000000000000000000..3cb74120", "masterMinter()": "0x000000000000000000..3cb74120", "owner()": "0x000000000000000000..3cb74120", "symbol()": "0x000000000000000000..00000000", "decimals()": "0x000000000000000000..00000006", "totalSupply()": "0x000000000000000000..d5b8034c"}
+   views error=['transferPolicyId()', 'PAUSE_ROLE()', 'ISSUER_ROLE()', 'BURN_BLOCKED_ROLE()'] first_err=error: {"code": 3, "message": "execution reverted"}
+tempo/pathUSD 0x20c0000000000000000000000000000000000000 code=1 fic=[] impl={}
+   views ok={"paused()": "0x000000000000000000..00000000", "transferPolicyId()": "0x000000000000000000..00000002", "symbol()": "0x000000000000000000..00000000", "decimals()": "0x000000000000000000..00000006", "totalSupply()": "0x000000000000000000..b40c530c", "PAUSE_ROLE()": "0x139c2898040ef16910..b816e46d", "ISSUER_ROLE()": "0x114e74f6ea3bd81999..1f2aa122", "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb34..18c41cae"}
+   views error=['blacklister()', 'pauser()', 'masterMinter()', 'owner()'] first_err=error: {"code": 3, "message": "execution reverted", "data": "0xaa4bc69abd102430000000000000000000000000000000000000000000000000
+tempo/0x20c0000000000000000000006a37da5c996874be 0x20c0000000000000000000006a37da5c996874be code=1 fic=[] impl={}
+   views ok={"paused()": "0x000000000000000000..00000000", "transferPolicyId()": "0x000000000000000000..00000002", "symbol()": "0x000000000000000000..00000000", "decimals()": "0x000000000000000000..00000006", "totalSupply()": "0x000000000000000000..22e72bf0", "PAUSE_ROLE()": "0x139c2898040ef16910..b816e46d", "ISSUER_ROLE()": "0x114e74f6ea3bd81999..1f2aa122", "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb34..18c41cae"}
+   views error=['blacklister()', 'pauser()', 'masterMinter()', 'owner()'] first_err=error: {"code": 3, "message": "execution reverted", "data": "0xaa4bc69abd102430000000000000000000000000000000000000000000000000
+tempo/0x20c000000000000000000000b9537d11c60e8b50 0x20c000000000000000000000b9537d11c60e8b50 code=1 fic=[] impl={}
+   views ok={"paused()": "0x000000000000000000..00000000", "transferPolicyId()": "0x000000000000000000..00000001", "symbol()": "0x000000000000000000..00000000", "decimals()": "0x000000000000000000..00000006", "totalSupply()": "0x000000000000000000..00cad88b", "PAUSE_ROLE()": "0x139c2898040ef16910..b816e46d", "ISSUER_ROLE()": "0x114e74f6ea3bd81999..1f2aa122", "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb34..18c41cae"}
+   views error=['blacklister()', 'pauser()', 'masterMinter()', 'owner()'] first_err=error: {"code": 3, "message": "execution reverted", "data": "0xaa4bc69abd102430000000000000000000000000000000000000000000000000
