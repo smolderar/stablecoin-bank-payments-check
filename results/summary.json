@@ -69,163 +69,168 @@
    "run": "20261216T234315Z",
    "started_utc": "2026-12-16T23:43:15Z",
    "seconds": 1190.8
+  },
+  {
+   "run": "20261217T004315Z",
+   "started_utc": "2026-12-17T00:43:15Z",
+   "seconds": 1048.9
   }
  ],
  "finality": {
   "ethereum": {
    "newest": {
-    "n": 32,
-    "p50": 770.577,
-    "p95": 771.869,
+    "n": 34,
+    "p50": 770.287,
+    "p95": 771.854,
     "max": 780.97,
     "min": 767.987
    },
    "oldest": {
-    "n": 32,
-    "p50": 1142.287,
-    "p95": 1143.75,
+    "n": 34,
+    "p50": 1142.126,
+    "p95": 1143.741,
     "max": 1143.954,
     "min": 1139.987
    },
    "final_is_latest": {
     "final_share": 0.0,
-    "polls": 4204
+    "polls": 4504
    },
    "lag_blocks": {
-    "n": 4204,
+    "n": 4504,
     "p50": 79.0,
-    "p95": 94.0,
+    "p95": 93.85,
     "max": 95,
     "min": 62
    },
    "safe_newest": {
-    "n": 32,
-    "p50": 386.287,
-    "p95": 387.75,
+    "n": 34,
+    "p50": 386.126,
+    "p95": 387.741,
     "max": 387.954,
     "min": 383.987
    },
    "block_interval": {
-    "n": 1043,
+    "n": 1117,
     "p50": 12.0,
     "p95": 12.0,
     "max": 24.0,
     "min": 12.0
    },
    "latest_seen_lag": {
-    "n": 1043,
-    "p50": 3.652,
-    "p95": 6.142,
+    "n": 1117,
+    "p50": 3.665,
+    "p95": 6.14,
     "max": 9.637,
     "min": 0.846
    }
   },
   "base": {
    "newest": {
-    "n": 29,
+    "n": 31,
     "p50": 821.158,
-    "p95": 833.804,
+    "p95": 835.06,
     "max": 843.173,
     "min": 801.137
    },
    "oldest": {
-    "n": 29,
+    "n": 31,
     "p50": 1207.758,
-    "p95": 1664.29,
+    "p95": 1591.829,
     "max": 1966.365,
-    "min": 1189.919
+    "min": 1186.354
    },
    "final_is_latest": {
     "final_share": 0.0,
-    "polls": 6302
+    "polls": 6752
    },
    "lag_blocks": {
-    "n": 6299,
-    "p50": 5146,
-    "p95": 8222.1,
+    "n": 6749,
+    "p50": 5130,
+    "p95": 8108.4,
     "max": 21167,
     "min": 4006
    },
    "safe_newest": {
-    "n": 429,
-    "p50": 18.562,
-    "p95": 31.536,
+    "n": 455,
+    "p50": 18.348,
+    "p95": 31.498,
     "max": 55.085,
-    "min": 7.209
+    "min": 6.955
    },
    "block_interval": {
-    "n": 6288,
+    "n": 6737,
     "p50": 0.2,
     "p95": 0.2,
     "max": 0.2,
     "min": 0.2
    },
    "latest_seen_lag": {
-    "n": 6288,
-    "p50": -0.037,
-    "p95": 0.074,
+    "n": 6737,
+    "p50": -0.039,
+    "p95": 0.073,
     "max": 0.445,
     "min": -0.14
    }
   },
   "arc": {
    "newest": {
-    "n": 12519,
-    "p50": 0.917,
-    "p95": 1.169,
+    "n": 13418,
+    "p50": 0.885,
+    "p95": 1.168,
     "max": 2.196,
     "min": 0.162
    },
    "oldest": {
-    "n": 12519,
-    "p50": 1.165,
-    "p95": 1.926,
+    "n": 13418,
+    "p50": 1.174,
+    "p95": 1.921,
     "max": 10.227,
     "min": 0.263
    },
    "final_is_latest": {
-    "final_share": 0.9189,
-    "polls": 12569
+    "final_share": 0.924,
+    "polls": 13469
    },
    "lag_blocks": {
-    "n": 12552,
+    "n": 13452,
     "p50": 0.0,
     "p95": 1.0,
     "max": 3,
     "min": 0
    },
    "block_interval": {
-    "n": 12527,
+    "n": 13426,
     "p50": 0.5,
     "p95": 0.5,
     "max": 1.0,
     "min": 0.0
    },
    "latest_seen_lag": {
-    "n": 12527,
-    "p50": 0.914,
-    "p95": 1.164,
+    "n": 13426,
+    "p50": 0.882,
+    "p95": 1.161,
     "max": 1.571,
     "min": 0.15
    }
   },
   "solana": {
    "lag_slots": {
-    "n": 12571,
+    "n": 13471,
     "p50": 1,
     "p95": 2.0,
     "max": 7,
     "min": 0
    },
    "slot_time": {
-    "n": 14,
+    "n": 15,
     "p50": 0.217,
     "p95": 0.218,
     "max": 0.219,
     "min": 0.214
    },
    "lag_seconds": {
-    "n": 12571,
+    "n": 13471,
     "p50": 0.217,
     "p95": 0.434,
     "max": 1.53,
@@ -234,14 +239,14 @@
   },
   "stellar": {
    "first_seen": {
-    "n": 2509,
-    "p50": 3.908,
-    "p95": 5.572,
+    "n": 2689,
+    "p50": 3.921,
+    "p95": 5.57,
     "max": 18.221,
     "min": 1.769
    },
    "close_interval": {
-    "n": 2509,
+    "n": 2689,
     "p50": 5.0,
     "p95": 5.0,
     "max": 6.0,
@@ -250,55 +255,55 @@
   },
   "rayls": {
    "newest": {
-    "n": 9378,
-    "p50": 2.312,
-    "p95": 3.172,
+    "n": 10047,
+    "p50": 2.327,
+    "p95": 3.18,
     "max": 10.562,
     "min": 1.276
    },
    "oldest": {
-    "n": 9378,
-    "p50": 2.323,
-    "p95": 3.217,
+    "n": 10047,
+    "p50": 2.369,
+    "p95": 3.258,
     "max": 23.143,
     "min": 1.276
    },
    "final_is_latest": {
     "final_share": 1.0,
-    "polls": 12472
+    "polls": 13371
    },
    "lag_blocks": {
-    "n": 12472,
-    "p50": 0.0,
+    "n": 13371,
+    "p50": 0,
     "p95": 0.0,
     "max": 0,
     "min": 0
    },
    "block_interval": {
-    "n": 9378,
+    "n": 10047,
     "p50": 1.0,
     "p95": 2.0,
     "max": 4.0,
     "min": 0.0
    },
    "latest_seen_lag": {
-    "n": 9378,
-    "p50": 2.312,
-    "p95": 3.172,
+    "n": 10047,
+    "p50": 2.327,
+    "p95": 3.18,
     "max": 10.562,
     "min": 1.276
    }
   },
   "tempo": {
    "newest": {
-    "n": 12398,
-    "p50": 0.862,
-    "p95": 1.105,
+    "n": 13297,
+    "p50": 0.861,
+    "p95": 1.104,
     "max": 1.257,
     "min": 0.565
    },
    "oldest": {
-    "n": 12398,
+    "n": 13297,
     "p50": 1.324,
     "p95": 1.572,
     "max": 21.943,
@@ -306,26 +311,26 @@
    },
    "final_is_latest": {
     "final_share": 0.9997,
-    "polls": 12419
+    "polls": 13319
    },
    "lag_blocks": {
-    "n": 12419,
+    "n": 13319,
     "p50": 0,
     "p95": 0.0,
     "max": 1,
     "min": -1
    },
    "block_interval": {
-    "n": 12398,
+    "n": 13297,
     "p50": 0.533,
     "p95": 0.561,
     "max": 0.658,
     "min": 0.494
    },
    "latest_seen_lag": {
-    "n": 12398,
-    "p50": 0.862,
-    "p95": 1.105,
+    "n": 13297,
+    "p50": 0.861,
+    "p95": 1.104,
     "max": 1.257,
     "min": 0.565
    }
@@ -333,9 +338,9 @@
  },
  "fees": {
   "stellar": {
-   "transfers": 280,
+   "transfers": 300,
    "fee_usd": {
-    "n": 280,
+    "n": 300,
     "p50": 2.3e-06,
     "p95": 2.26e-05,
     "max": 3.38e-05,
@@ -347,9 +352,9 @@
    ]
   },
   "arc": {
-   "transfers": 266,
+   "transfers": 286,
    "fee_usd": {
-    "n": 266,
+    "n": 286,
     "p50": 0.00063,
     "p95": 0.0018456,
     "max": 0.00693,
@@ -362,10 +367,10 @@
    ]
   },
   "tempo": {
-   "transfers": 280,
+   "transfers": 300,
    "fee_usd": {
-    "n": 280,
-    "p50": 2.8e-05,
+    "n": 300,
+    "p50": 2.78e-05,
     "p95": 6.1e-05,
     "max": 0.0004537,
     "min": 1.6e-05
@@ -376,11 +381,11 @@
    ]
   },
   "ethereum": {
-   "transfers": 220,
+   "transfers": 240,
    "fee_usd": {
-    "n": 220,
+    "n": 240,
     "p50": 0.0170555,
-    "p95": 0.177233,
+    "p95": 0.1739556,
     "max": 1.1884757,
     "min": 0.0034089
    },
@@ -404,11 +409,11 @@
    ]
   },
   "solana": {
-   "transfers": 34,
+   "transfers": 35,
    "fee_usd": {
-    "n": 34,
-    "p50": 0.0005799,
-    "p95": 0.007004,
+    "n": 35,
+    "p50": 0.0005781,
+    "p95": 0.0069036,
     "max": 0.022183,
     "min": 0.0002672
    },
@@ -419,11 +424,11 @@
    ]
   },
   "base": {
-   "transfers": 280,
+   "transfers": 300,
    "fee_usd": {
-    "n": 280,
+    "n": 300,
     "p50": 0.000437,
-    "p95": 0.0050281,
+    "p95": 0.0049595,
     "max": 0.0619256,
     "min": 0.0002984
    },
@@ -435,27 +440,27 @@
  },
  "sends": {
   "arc_testnet": {
-   "attempts": 14,
-   "confirmed": 14,
+   "attempts": 15,
+   "confirmed": 15,
    "skipped": 0,
    "errors": 0,
    "receipt_s": {
-    "n": 14,
-    "p50": 0.624,
-    "p95": 0.944,
+    "n": 15,
+    "p50": 0.619,
+    "p95": 0.937,
     "max": 1.038,
     "min": 0.358
    },
    "finalized_s": {
-    "n": 14,
-    "p50": 0.929,
-    "p95": 1.206,
+    "n": 15,
+    "p50": 0.893,
+    "p95": 1.194,
     "max": 1.369,
     "min": 0.476
    },
    "not_finalized_in_time": 0,
    "fee_native": {
-    "n": 14,
+    "n": 15,
     "p50": 0.000525,
     "p95": 0.000525,
     "max": 0.000525,
@@ -475,31 +480,32 @@
     "0x9f25f7ce63d1fd67e0c4068fc71c761f84d5473ce95f4ade4dd7f14d928b0a55",
     "0x770ccd20407064a3036fa71930f8d9efe8b991a840e87a80e3a7a025ba15c8cc",
     "0x0a0cffccc660465c58f4628b6a016f133ed8729a2dab4eb806393d1ec8603127",
-    "0x58d9488fb55a1b70276247041c7d95ec1a92a4e97731c8dbbcdc229bddd9a442"
+    "0x58d9488fb55a1b70276247041c7d95ec1a92a4e97731c8dbbcdc229bddd9a442",
+    "0x9ed343b1c1481f00747f45624fd39f3a495bf5bf4078440edeb3331ef661d05a"
    ]
   },
   "rayls_testnet": {
-   "attempts": 14,
-   "confirmed": 14,
+   "attempts": 15,
+   "confirmed": 15,
    "skipped": 0,
    "errors": 0,
    "receipt_s": {
-    "n": 14,
-    "p50": 1.899,
-    "p95": 7.827,
+    "n": 15,
+    "p50": 1.868,
+    "p95": 7.05,
     "max": 17.927,
     "min": 1.364
    },
    "finalized_s": {
-    "n": 14,
-    "p50": 2.075,
-    "p95": 7.967,
+    "n": 15,
+    "p50": 2.03,
+    "p95": 7.194,
     "max": 18.017,
     "min": 1.461
    },
    "not_finalized_in_time": 0,
    "fee_native": {
-    "n": 14,
+    "n": 15,
     "p50": 0.001008,
     "p95": 0.001008,
     "max": 0.001008,
@@ -519,33 +525,34 @@
     "0x97ea035af9f6907f04d0bd86c1861617ed5fe9d80668481dab1fba3e7f90f2d7",
     "0x488c420c7f1c457e1f3dde5efa54e5c8922675446a1cf56857db70a09c81517e",
     "0xfca6dbe512a1670c69531a03cfed987867763da13d61872c64c0ec9f05a1276b",
-    "0x5b7e9fd88edb3be8df4f4e121438786009ec9342dfeedbf47caa26f1dd1f2988"
+    "0x5b7e9fd88edb3be8df4f4e121438786009ec9342dfeedbf47caa26f1dd1f2988",
+    "0x60642e92bbd7ac7931a4f5755c09131055ee0d6e8924e7ba9e73a23a2b63db90"
    ]
   },
   "sepolia": {
-   "attempts": 14,
-   "confirmed": 14,
+   "attempts": 15,
+   "confirmed": 15,
    "skipped": 0,
    "errors": 0,
    "receipt_s": {
-    "n": 14,
-    "p50": 11.668,
-    "p95": 27.7,
+    "n": 15,
+    "p50": 12.506,
+    "p95": 27.137,
     "max": 35.011,
     "min": 7.996
    },
    "finalized_s": {
-    "n": 14,
-    "p50": 990.1,
-    "p95": 1154.002,
+    "n": 15,
+    "p50": 971.511,
+    "p95": 1153.311,
     "max": 1162.993,
     "min": 831.246
    },
    "not_finalized_in_time": 0,
    "fee_native": {
-    "n": 14,
-    "p50": 5.1e-08,
-    "p95": 9e-08,
+    "n": 15,
+    "p50": 5e-08,
+    "p95": 8.9e-08,
     "max": 1.03e-07,
     "min": 0.0
    },
@@ -563,33 +570,34 @@
     "0x9fae75a0aa9fb381a6d1a41293d775bd6242c173711a24416cc521efcb668490",
     "0xf32bb4699cff36e699a00765a887ee62be674bd849549482911cf32822ab40e8",
     "0x83612a8d60f39f170cebd98c894f62c06c37bfef9bcd28288ba416b4baceccb2",
-    "0x81ab10da2e3d3f99afdc8d1b99c3f97fda36605bfa488a75b3c3ecc39c4effb4"
+    "0x81ab10da2e3d3f99afdc8d1b99c3f97fda36605bfa488a75b3c3ecc39c4effb4",
+    "0x4ac48603ef3649a98d2c92a1eb78359887a7bac612b5b2507a0af5fe70f73c94"
    ]
   },
   "base_sepolia": {
-   "attempts": 14,
-   "confirmed": 14,
+   "attempts": 15,
+   "confirmed": 15,
    "skipped": 0,
    "errors": 0,
    "receipt_s": {
-    "n": 14,
+    "n": 15,
     "p50": 0.357,
-    "p95": 0.404,
+    "p95": 0.4,
     "max": 0.455,
     "min": 0.327
    },
    "finalized_s": {
-    "n": 14,
-    "p50": 1133.374,
-    "p95": 1313.18,
+    "n": 15,
+    "p50": 1110.242,
+    "p95": 1311.49,
     "max": 1335.146,
     "min": 947.247
    },
    "not_finalized_in_time": 0,
    "fee_native": {
-    "n": 14,
-    "p50": 2.84e-07,
-    "p95": 6.85e-07,
+    "n": 15,
+    "p50": 2.98e-07,
+    "p95": 6.44e-07,
     "max": 1.222e-06,
     "min": 2.7e-07
    },
@@ -607,14 +615,15 @@
     "0xc83e80605798c2d55264da7009c97cdbfb968488c32b49b6bcdeccd27f28bd5c",
     "0xe8a4c56b71020ca73c45ba8dddde54885967ec877fe955c9741c0a1802f3a090",
     "0xcf7b2f2bbfd7ce7f1332e5d6d2451a8d4b885b382051bc746de38ab1ef4838ed",
-    "0xe7b65bc5cbb70ac00c7663088a34d81cce19b4455fb12c048dcf2de887e25b15"
+    "0xe7b65bc5cbb70ac00c7663088a34d81cce19b4455fb12c048dcf2de887e25b15",
+    "0x169fa0adce40ab1966d7665b7d5505660d8de62475d71cd1347916ac7f059279"
    ]
   }
  },
  "controls": {
   "solana": {
    "chain": "solana",
-   "t": 1797464595.607,
+   "t": 1797468195.428,
    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
    "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
    "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
@@ -624,7 +633,7 @@
   },
   "stellar": {
    "chain": "stellar",
-   "t": 1797464596.036,
+   "t": 1797468196.034,
    "issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
    "account_flags": {
     "auth_required": false,
@@ -640,9 +649,58 @@
     "auth_clawback_enabled": false
    }
   },
+  "base": {
+   "chain": "base",
+   "t": 1797468195.334,
+   "tokens": {
+    "USDC": {
+     "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+     "views": {
+      "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "blacklister()": "0x0000000000000000000000001f2e3a640175d20ac31ed523b6733b977173e277",
+      "pauser()": "0x000000000000000000000000d3571b3bc51cecff49194ad67afffc648d5e07b4",
+      "masterMinter()": "0x0000000000000000000000002230393edad0299b7e7b59f20aa856cd1bed52e1",
+      "owner()": "0x0000000000000000000000003abd6f64a422225e61e435bae41db12096106df7",
+      "transferPolicyId()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+      "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553444300000000000000000000000000000000000000000000000000000000",
+      "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+      "totalSupply()": "0x000000000000000000000000000000000000000000000000000ea95c659552a9",
+      "PAUSE_ROLE()": "error: HTTP Error 429: Too Many Requests",
+      "ISSUER_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
+      "BURN_BLOCKED_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}"
+     },
+     "code_bytes": 1852,
+     "functions_in_code": {
+      "blacklist(address)": false,
+      "pause()": false,
+      "unpause()": false,
+      "freeze(address)": false,
+      "freezeAccount(address)": false,
+      "burnBlocked(address,uint256)": false,
+      "changeTransferPolicyId(uint64)": false
+     },
+     "implementation": {
+      "0x2ce6311ddae708829bc0784c967b7d77d19fd779": {
+       "slot": "0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3",
+       "code_bytes": 23464,
+       "functions_in_code": {
+        "blacklist(address)": true,
+        "pause()": true,
+        "unpause()": true,
+        "freeze(address)": false,
+        "freezeAccount(address)": false,
+        "burnBlocked(address,uint256)": false,
+        "changeTransferPolicyId(uint64)": false
+       }
+      }
+     }
+    }
+   },
+   "errors": []
+  },
   "ethereum": {
    "chain": "ethereum",
-   "t": 1797464595.544,
+   "t": 1797468195.333,
    "tokens": {
     "USDC": {
      "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
@@ -655,7 +713,7 @@
       "transferPolicyId()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0x\"}",
       "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553444300000000000000000000000000000000000000000000000000000000",
       "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
-      "totalSupply()": "0x00000000000000000000000000000000000000000000000000a5b983c8f4fba5",
+      "totalSupply()": "0x00000000000000000000000000000000000000000000000000a5e825feb123c7",
       "PAUSE_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0x\"}",
       "ISSUER_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0x\"}",
       "BURN_BLOCKED_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0x\"}"
@@ -689,58 +747,9 @@
    },
    "errors": []
   },
-  "base": {
-   "chain": "base",
-   "t": 1797464595.545,
-   "tokens": {
-    "USDC": {
-     "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-     "views": {
-      "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
-      "blacklister()": "0x0000000000000000000000001f2e3a640175d20ac31ed523b6733b977173e277",
-      "pauser()": "0x000000000000000000000000d3571b3bc51cecff49194ad67afffc648d5e07b4",
-      "masterMinter()": "0x0000000000000000000000002230393edad0299b7e7b59f20aa856cd1bed52e1",
-      "owner()": "0x0000000000000000000000003abd6f64a422225e61e435bae41db12096106df7",
-      "transferPolicyId()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
-      "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553444300000000000000000000000000000000000000000000000000000000",
-      "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
-      "totalSupply()": "0x000000000000000000000000000000000000000000000000000eb06f8382300e",
-      "PAUSE_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
-      "ISSUER_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
-      "BURN_BLOCKED_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}"
-     },
-     "code_bytes": 1852,
-     "functions_in_code": {
-      "blacklist(address)": false,
-      "pause()": false,
-      "unpause()": false,
-      "freeze(address)": false,
-      "freezeAccount(address)": false,
-      "burnBlocked(address,uint256)": false,
-      "changeTransferPolicyId(uint64)": false
-     },
-     "implementation": {
-      "0x2ce6311ddae708829bc0784c967b7d77d19fd779": {
-       "slot": "0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3",
-       "code_bytes": 23464,
-       "functions_in_code": {
-        "blacklist(address)": true,
-        "pause()": true,
-        "unpause()": true,
-        "freeze(address)": false,
-        "freezeAccount(address)": false,
-        "burnBlocked(address,uint256)": false,
-        "changeTransferPolicyId(uint64)": false
-       }
-      }
-     }
-    }
-   },
-   "errors": []
-  },
   "arc": {
    "chain": "arc",
-   "t": 1797464595.545,
+   "t": 1797468195.334,
    "tokens": {
     "USDC": {
      "address": "0x3600000000000000000000000000000000000000",
@@ -753,10 +762,10 @@
       "transferPolicyId()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
       "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000045553444300000000000000000000000000000000000000000000000000000000",
       "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
-      "totalSupply()": "0x000000000000000000000000000000000000000000000000000697239f854712",
+      "totalSupply()": "0x000000000000000000000000000000000000000000000000000697debd9529d4",
       "PAUSE_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
       "ISSUER_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}",
-      "BURN_BLOCKED_ROLE()": "error: {\"code\": 3, \"message\": \"execution reverted\"}"
+      "BURN_BLOCKED_ROLE()": "error: {\"message\": \"execution reverted\", \"code\": 3}"
      },
      "code_bytes": 1798,
      "functions_in_code": {
@@ -775,7 +784,7 @@
   },
   "rayls": {
    "chain": "rayls",
-   "t": 1797464595.546,
+   "t": 1797468195.335,
    "tokens": {
     "USDr": {
      "address": "0x0000000000000000000000000000000000000400",
@@ -838,7 +847,7 @@
   },
   "tempo": {
    "chain": "tempo",
-   "t": 1797464613.831,
+   "t": 1797468213.258,
    "tokens": {
     "pathUSD": {
      "address": "0x20c0000000000000000000000000000000000000",
@@ -868,6 +877,34 @@
      },
      "implementation": {}
     },
+    "0x20c00000000000000000000014f22ca97301eb73": {
+     "address": "0x20c00000000000000000000014f22ca97301eb73",
+     "views": {
+      "paused()": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "blacklister()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69abd102430000000000000000000000000000000000000000000000000",
+      "pauser()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a9fd0506d000000000000000000000000000000000000000000000000",
+      "masterMinter()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a35d99f35000000000000000000000000000000000000000000000000",
+      "owner()": "error: {\"code\": 3, \"message\": \"execution reverted\", \"data\": \"0xaa4bc69a8da5cb5b000000000000000000000000000000000000000000000000",
+      "transferPolicyId()": "0x0000000000000000000000000000000000000000000000000000000000000003",
+      "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000055553445430000000000000000000000000000000000000000000000000000000",
+      "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
+      "totalSupply()": "0x000000000000000000000000000000000000000000000000000005e1f84d8521",
+      "PAUSE_ROLE()": "0x139c2898040ef16910dc9f44dc697df79363da767d8bc92f2e310312b816e46d",
+      "ISSUER_ROLE()": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
+      "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb349eab611f5d1168acd4303574993f8cdc98b1cd18c41cae"
+     },
+     "code_bytes": 1,
+     "functions_in_code": {
+      "blacklist(address)": false,
+      "pause()": false,
+      "unpause()": false,
+      "freeze(address)": false,
+      "freezeAccount(address)": false,
+      "burnBlocked(address,uint256)": false,
+      "changeTransferPolicyId(uint64)": false
+     },
+     "implementation": {}
+    },
     "0x20c0000000000000000000006a37da5c996874be": {
      "address": "0x20c0000000000000000000006a37da5c996874be",
      "views": {
@@ -879,7 +916,7 @@
       "transferPolicyId()": "0x0000000000000000000000000000000000000000000000000000000000000002",
       "symbol()": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000044f55534400000000000000000000000000000000000000000000000000000000",
       "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
-      "totalSupply()": "0x00000000000000000000000000000000000000000000000000029603dc19d4d0",
+      "totalSupply()": "0x000000000000000000000000000000000000000000000000000295de3668d6a0",
       "PAUSE_ROLE()": "0x139c2898040ef16910dc9f44dc697df79363da767d8bc92f2e310312b816e46d",
       "ISSUER_ROLE()": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
       "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb349eab611f5d1168acd4303574993f8cdc98b1cd18c41cae"
@@ -907,7 +944,7 @@
       "transferPolicyId()": "0x0000000000000000000000000000000000000000000000000000000000000001",
       "symbol()": "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000006555344432e650000000000000000000000000000000000000000000000000000",
       "decimals()": "0x0000000000000000000000000000000000000000000000000000000000000006",
-      "totalSupply()": "0x00000000000000000000000000000000000000000000000000001b897d0de95b",
+      "totalSupply()": "0x00000000000000000000000000000000000000000000000000001b8978006c8b",
       "PAUSE_ROLE()": "0x139c2898040ef16910dc9f44dc697df79363da767d8bc92f2e310312b816e46d",
       "ISSUER_ROLE()": "0x114e74f6ea3bd819998f78687bfcb11b140da08e9b7d222fa9c1f1ba1f2aa122",
       "BURN_BLOCKED_ROLE()": "0x7408fdc0d31c7bcb349eab611f5d1168acd4303574993f8cdc98b1cd18c41cae"
