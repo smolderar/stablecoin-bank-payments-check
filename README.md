@@ -1,8 +1,8 @@
 # Which blockchains are best for stablecoin payments between banks?
 
-There is no single best chain: for stablecoin payments between banks, the realistic options in 2026 include Ethereum and Base (where J.P. Morgan's JPM Coin runs), Solana and Stellar, the stablecoin-gas chains Arc and Tempo, and bank-focused networks such as Canton and Rayls. In my one-day test on 16-17 December 2026 (UTC), all seven public chains I measured showed the sender, receiver and amount of every sampled payment. For confidential flows, the options among these are Canton, where each party sees only its own part, and Rayls, where payments can run on a permissioned Private Network and Enygma shields them from the public, but not from the designated auditor.
+There is no single best chain: for stablecoin payments between banks, the realistic options in 2026 include Ethereum and Base (where J.P. Morgan's deposit token JPM Coin runs), Solana and Stellar, the stablecoin-gas chains Arc and Tempo, and bank-focused networks such as Canton and Rayls. In my one-day test on 16-17 December 2026 (UTC), all seven public chains I measured showed the sender, receiver and amount of every sampled payment. For confidential flows, the options among these are Canton, where each party sees only its own part, and Rayls, where, according to its docs, payments can run on a permissioned Private Network and Enygma shields them from the public, but not from the designated auditor.
 
-Speed and cost split the public chains. Solana, Arc, Tempo, the Rayls Public Chain and Stellar were final within seconds, Ethereum and Base took about 16 to 20 minutes, and the median network fee ran from $0.0000023 on Stellar to $0.0117 on Ethereum.
+Speed and cost split the public chains. Solana, Arc, Tempo, the Rayls Public Chain and Stellar were final within seconds, Ethereum and Base took about 19 to 20 minutes for the oldest block in each batch to become final, and the median network fee ran from $0.0000023 on Stellar to $0.0117 on Ethereum.
 
 What I did: 24 hourly read-only runs on seven mainnets (16 Dec 2026 10:44 UTC to 17 Dec 2026 10:04 UTC), plus 96 payments of my own on four testnets. The plan was written first and its hash was put on the Rayls testnet before the first run. Every raw file, the scripts and a checker that recomputes every number from my runs are in this repo.
 
@@ -13,7 +13,7 @@ What I did: 24 hourly read-only runs on seven mainnets (16 Dec 2026 10:44 UTC to
 3. **My own payments, same script and same clock.** Submit to final took a median of 0.85 s on Arc testnet, 2.05 s on Rayls testnet, 965 s on Ethereum Sepolia and 1,150 s on Base Sepolia. All 96 payments were confirmed and finalized.
 4. **Fees.** The median network fee per stablecoin transfer was $0.0000023 on Stellar, $0.000024 on Tempo, $0.00045 on Base, $0.00046 on Solana, $0.00063 on Arc, 0.001008 USDr on the Rayls Public Chain and $0.0117 on Ethereum (p95 $0.169).
 5. **Visibility.** In all 2,370 sampled mainnet transfers, the sender, the receiver and the amount could be read from public data without any key.
-6. **Issuer controls.** Every USDC and Tempo token I checked carries an issuer-side control: blacklist and pause in USDC's code on Ethereum and Base, blacklister and pauser roles on Arc's USDC, pause and burn-blocked roles on Tempo's TIP-20 tokens, a freeze authority on Solana's USDC and revocable authorization on Stellar's USDC. On the Rayls Public Chain, USDr is the native gas token, and the USDC-style role calls returned no roles. On Rayls Private Networks, the operator can freeze a participant, and a token can be frozen per chain (docs).
+6. **Issuer controls.** USDC on Ethereum, Base, Arc, Solana and Stellar, and every Tempo token I checked, carries an issuer-side control: blacklist and pause in USDC's code on Ethereum and Base, blacklister and pauser roles on Arc's USDC, pause and burn-blocked roles on Tempo's TIP-20 tokens, a freeze authority on Solana's USDC and revocable authorization on Stellar's USDC. On the Rayls Public Chain, USDr is the native gas token, built into the chain, so it has no USDC-style role functions to read; my read does not show whether USDr can be restricted in another way. On Rayls Private Networks, the operator can freeze a participant, and a token can be frozen per chain (docs).
 7. **Enygma Public (testnet pilot).** My private send showed no USDr transfer, neither of my addresses and no amount on the explorer. My public control send showed all three.
 
 ## Comparison table
@@ -28,13 +28,13 @@ Measured columns come from my runs. Docs and news columns are linked in the Sour
 | Stellar | XLM | A closed ledger is final | One ledger every 5 s (median) | $0.0000023 (480) | Yes, 480 of 480 | Authorization revocable, clawback off | Visa pilot |
 | Arc | USDC | Yes, 92.5% of polls | My testnet payments 0.85 s | $0.00063 (445) | Yes, 445 of 445 | Blacklister and pauser roles | Visa pilot. Validators (not banks) include BlackRock, DTCC, ICE, Mastercard and Visa (The Block) |
 | Tempo | USD stablecoins | Yes, 99.98% of polls | Not tested with my own payment | $0.000024 (480) | Yes, 480 of 480 | Pause, issuer and burn-blocked roles, transfer policy | Visa pilot; design partners include Standard Chartered, Visa and Mastercard (The Block) |
-| Rayls Public Chain | USDr | Yes, 100% of polls | My testnet payments 2.05 s | 0.001008 USDr, the same in every payment I saw (1 mainnet transfer, 24 testnet payments) | Yes, 1 of 1 | USDr is the native gas token; USDC-style role calls returned no roles | Mainnet since 30 Apr 2026 (Rayls docs) |
-| Rayls Private Network and Sovereign (not measured) | Gasless (docs) | n/a | n/a | n/a | Private Network membership is permissioned; members see proofs, not contents; Enygma shields from the public, not from the designated auditor (docs) | The operator can freeze a participant; a token can be frozen per chain (docs) | See "Where Rayls fits" |
+| Rayls Public Chain | USDr | Yes, 100% of polls | My testnet payments 2.05 s | 0.001008 USDr, the same in every payment I saw (1 mainnet transfer, 24 testnet payments) | Yes, 1 of 1 | USDr is the native gas token, built into the chain; no USDC-style role functions to read | Mainnet since 30 Apr 2026 (Rayls docs) |
+| Rayls Private Network and Sovereign (not measured) | Gasless (docs) | n/a | n/a | n/a | Private Network membership is permissioned; with Enygma on Sovereign, members see proofs, not contents; Enygma shields from the public, not from the designated auditor (docs) | The operator can freeze a participant; a token can be frozen per chain (docs) | See "Where Rayls fits" |
 | Canton (not measured) | n/a | n/a | n/a | n/a | Each party sees only its own part of a transaction (Canton docs) | n/a | Visa pilot; HSBC simulated tokenised deposit pilot (FF News); Societe Generale EURCV and USDCV planned (Cointelegraph) |
 
 The full numbers (p50, p95 and maximum per chain) are in [results/TABLE.md](results/TABLE.md) and [results/summary.json](results/summary.json).
 
-## What banks are doing on these chains today
+## What banks use or pilot today
 
 J.P. Morgan's deposit token JPM Coin (JPMD) went live on Base on 12 November 2025 for institutional clients and came to Ethereum on 19 October 2026 (The Block). Cointelegraph reported in January 2026 that it plans to launch natively on Canton during 2026; I found no source confirming that launch yet.
 
@@ -50,11 +50,11 @@ Tron and the XRP Ledger also came up when I asked Google this question on 16 Dec
 
 ## How to choose, by what the bank needs (my read)
 
-If the payment must be final within seconds, Solana, Arc, Tempo, the Rayls Public Chain and Stellar all met that in my runs. On Ethereum and Base a payment took about 16 to 20 minutes to become final in my runs, even though it showed up in a block much sooner.
+If the payment must be final within seconds, Solana, Arc, Tempo, the Rayls Public Chain and Stellar all met that in my runs. On Ethereum and Base, my test payments took about 16 minutes on Sepolia and 19 on Base Sepolia to become final, and on mainnet the oldest block in each batch took 19 to 20 minutes, even though a payment shows up in a block much sooner.
 
 If the treasury team wants fees in dollars rather than in a volatile token, Arc (USDC), Tempo (USD stablecoins) and the Rayls Public Chain (USDr) charge gas in a dollar token. On Ethereum, Base, Solana and Stellar, fees are paid in ETH, SOL or XLM.
 
-If other banks must not see who paid whom and how much, none of the seven public chains does that by default: every sampled transfer was readable. Canton is private by design, Arc's opt-in privacy was still in development when I checked, and Rayls offers permissioned Private Networks plus Enygma, which shields the sender, recipient and amount from the public, but not from the designated auditor.
+If other banks must not see who paid whom and how much, none of the seven public chains does that by default: every sampled transfer was readable. Canton is private by design, Arc's opt-in privacy was still in development at its mainnet launch on 16 September 2026 (The Block), and Rayls offers permissioned Private Networks plus Enygma, which shields the sender, recipient and amount from the public, but not from the designated auditor.
 
 If the counterparty bank already holds JPM Coin, Ethereum and Base are where that token is today.
 
@@ -62,13 +62,13 @@ If the counterparty bank already holds JPM Coin, Ethereum and Base are where tha
 
 Rayls has a Public Chain, Sovereign chains and Private Networks, and Enygma for privacy.
 
-The Rayls Public Chain is a public chain, live on mainnet since 30 April 2026, with gas paid in USDr, which the docs describe as "pegged 1:1 to the US dollar and backed by USDC bridged from Ethereum". In my runs its finalized block was the newest block in every one of 21,472 polls, and a simple transfer cost 0.001008 USDr (21,000 gas at 48 gwei) every time I saw one. Like the other public chains, it shows sender, receiver and amount.
+The Rayls Public Chain is a public chain, live on mainnet since 30 April 2026, with gas paid in USDr, which the docs describe as "pegged 1:1 to the US dollar and backed by USDC bridged from Ethereum". In my runs its finalized block was the newest block in every one of 21,472 polls, and a simple transfer cost 0.001008 USDr (21,000 gas at 48 gwei) in the 1 mainnet transfer and all 24 testnet payments I saw. Like the other public chains, it shows sender, receiver and amount.
 
-For flows that must stay confidential, Rayls has Sovereign chains and Private Networks. A Sovereign chain is "operated by a single institution", Private Network membership is permissioned with rules "set by the participating institutions", and both are gasless according to the docs. Inside a Private Network, the docs say proofs are visible to members but "the contents are not". The operator of a Private Network can freeze a participant, which then "can't exchange messages, tokens or Enygma transfers with other participants".
+For flows that must stay confidential, Rayls has Sovereign chains and Private Networks. A Sovereign chain is "operated by a single institution", Private Network membership is permissioned with rules "set by the participating institutions", and both are gasless according to the docs. For Enygma on Rayls Sovereign, the docs say proofs are visible to members but "the contents are not". The operator of a Private Network can freeze a participant, which then "can't exchange messages, tokens or Enygma transfers with other participants".
 
-Enygma is the privacy layer. The sender, the recipient and the amount are shielded from the public, but not from the designated auditor, and the docs say the auditor "can read but can't freeze or move funds". Enygma Public, on the Rayls Public Chain, is a testnet pilot.
+Enygma is the privacy layer. The sender, the recipient and the amount are shielded from the public, but not from the designated auditor. On Enygma Public, the docs say the auditor "can read but can't freeze or move funds"; Enygma Public is a testnet pilot on the Rayls testnet.
 
-The Rayls docs list XP Inc.'s USDXP stablecoin and Núclea (150+ financial institutions) among institutions in production. Núclea says on rayls.com: "We decided to build our private network with Rayls."
+The Rayls docs list XP Inc.'s USDXP stablecoin and Núclea among institutions in production, and describe Núclea as supporting 150+ financial institutions. Núclea says on rayls.com: "We decided to build our private network with Rayls."
 
 ## My Enygma check: what a private payment shows
 
@@ -84,12 +84,12 @@ This is an estimate, not a quote. Take a bank that sends 10,000 stablecoin payme
 
 | Chain | Network fees per year at the measured median |
 |---|---|
-| Stellar | $8.39 |
+| Stellar | $8.40 |
 | Tempo | $87.60 |
 | Base | $1,655.64 |
 | Solana | $1,684.84 |
 | Arc | $2,299.50 |
-| Rayls Public Chain | 3,679.20 USDr (USDr is pegged 1:1 to the US dollar, per the docs) |
+| Rayls Public Chain | 3,679.20 USDr (1 mainnet transfer and 24 testnet payments, same fee; USDr is pegged 1:1 to the US dollar, per the docs) |
 | Ethereum | $42,818.15 (at the p95 fee: $617,969) |
 | Rayls Private Network | Gasless (docs) |
 
@@ -121,18 +121,18 @@ Yes. In all 2,370 transfers I sampled on seven public chains, the sender, the re
 
 ### Can the stablecoin issuer freeze a payment?
 
-On every USDC and Tempo token I checked, the issuer has a control for it: blacklist and pause for USDC on Ethereum, Base and Arc, a freeze authority on Solana, revocable authorization on Stellar, pause and burn-blocked roles on Tempo. On the Rayls Public Chain, USDr is the native gas token and the USDC-style role calls returned no roles; on a Rayls Private Network the operator can freeze a participant (docs). Whether and when anyone uses these controls is policy, which I did not test.
+For USDC on Ethereum, Base, Arc, Solana and Stellar, and for every Tempo token I checked, the issuer has a control: blacklist and pause for USDC on Ethereum, Base and Arc, a freeze authority on Solana, revocable authorization on Stellar, pause and burn-blocked roles on Tempo. On the Rayls Public Chain, USDr is the native gas token, built into the chain, so it has no USDC-style role functions to read, and my read does not show whether USDr can be restricted in another way; on a Rayls Private Network the operator can freeze a participant (docs). Whether and when anyone uses these controls is policy, which I did not test.
 
 ### Where does Rayls fit for bank-to-bank stablecoin payments?
 
-Rayls fits when banks want confidential payments with a designated auditor: Private Networks for members, Sovereign chains for each institution and Enygma for privacy. Its Public Chain gives public settlement in USDr, with the same fee in every transfer I saw and a finalized block that was always the newest block in my runs.
+Rayls fits when banks want confidential payments with a designated auditor: Private Networks for members, Sovereign chains for each institution and Enygma for privacy. Its Public Chain gives public settlement in USDr, with the same fee, 0.001008 USDr, in the 1 mainnet transfer and 24 testnet payments I saw, and a finalized block that was always the newest block in my runs.
 
 ## Glossary
 
 - Finality: the point after which a payment cannot be reversed by the chain.
 - Deterministic finality: a block is final as soon as it is produced, with no waiting period.
 - Gas: the network fee, paid in the chain's fee token.
-- Designated auditor: the party an Enygma payment is not shielded from; the docs say it can read but can't freeze or move funds.
+- Designated auditor: the party an Enygma payment is not shielded from; on Enygma Public, the docs say it can read but can't freeze or move funds.
 - Private Network: a Rayls network whose members are permissioned institutions.
 - Rayls Sovereign: an EVM chain run by a single institution.
 
@@ -200,9 +200,9 @@ git diff --stat
 - Tempo fees: https://tempo.com/developers/docs/protocol/fees
 - Tempo mainnet and design partners (The Block, 18 Mar 2026): https://www.theblock.co/news/ecosystems/2026-03-18-tempo-mainnet-goes-live-with-machine-payments-protocol-for-agents-394131
 - Base transaction finality: https://docs.base.org/base-chain/network-information/transaction-finality
-- Solana finality: https://solana.com/developers/docs/defi/finality
+- Solana finality (read 18 Dec 2026): https://solana.com/developers/docs/defi/finality
 - Stellar consensus (read 18 Dec 2026): https://stellar.org/learn/stellar-consensus-protocol
-- Canton privacy model: https://docs.canton.network/overview/learn/privacy-model
+- Canton privacy model (read 18 Dec 2026): https://docs.canton.network/overview/learn/privacy-model
 - JPM Coin on Base (The Block, 12 Nov 2025): https://www.theblock.co/news/business/2025-11-12-jpmorgan-deposit-token-jpm-coin-378493
 - JPM Coin on Ethereum (The Block, 19 Oct 2026): https://theblock.co/news/business/2026-10-19-jpmorgan-jpm-coin-deposit-token-ethereum-418874
 - JPM Coin to Canton (Cointelegraph, 7 Jan 2026): https://cointelegraph.com/news/jpm-coin-heads-to-canton-network
