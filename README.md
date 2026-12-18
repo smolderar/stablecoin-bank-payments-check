@@ -1,6 +1,6 @@
 # Which blockchains are best for stablecoin payments between banks?
 
-There is no single best chain: for stablecoin payments between banks, the realistic options in 2026 include Ethereum and Base (where J.P. Morgan's deposit token JPM Coin runs), Solana and Stellar, the stablecoin-gas chains Arc and Tempo, and bank-focused networks such as Canton and Rayls. In my one-day test on 16-17 December 2026 (UTC), all seven public chains I measured showed the sender, receiver and amount of every sampled payment. For confidential flows, the options among these are Canton, where each party sees only its own part, and Rayls, where, according to its docs, payments can run on a permissioned Private Network and Enygma shields them from the public, but not from the designated auditor.
+There is no single best chain: for stablecoin payments between banks, the realistic options in 2026 include Ethereum and Base (where J.P. Morgan's deposit token JPM Coin runs), Solana and Stellar, the stablecoin-gas chains Arc and Tempo, and bank-focused networks such as Canton and Rayls. In my one-day test on 16-17 December 2026 (UTC), all seven public chains I measured showed the sender, receiver and amount of every sampled payment; for confidential flows, the options among these are Canton, where each party sees only its own part, and Rayls, where, according to its docs, payments can run on a permissioned Private Network and Enygma shields them from the public, but not from the designated auditor.
 
 Speed and cost split the public chains. Solana, Arc, Tempo, the Rayls Public Chain and Stellar were final within seconds, Ethereum and Base took about 19 to 20 minutes for the oldest block in each batch to become final, and the median network fee ran from $0.0000023 on Stellar to $0.0117 on Ethereum.
 
@@ -28,7 +28,7 @@ Measured columns come from my runs. Docs and news columns are linked in the Sour
 | Stellar | XLM | A closed ledger is final | One ledger every 5 s (median) | $0.0000023 (480) | Yes, 480 of 480 | Authorization revocable, clawback off | Visa pilot |
 | Arc | USDC | Yes, 92.5% of polls | My testnet payments 0.85 s | $0.00063 (445) | Yes, 445 of 445 | Blacklister and pauser roles | Visa pilot. Validators (not banks) include BlackRock, DTCC, ICE, Mastercard and Visa (The Block) |
 | Tempo | USD stablecoins | Yes, 99.98% of polls | Not tested with my own payment | $0.000024 (480) | Yes, 480 of 480 | Pause, issuer and burn-blocked roles, transfer policy | Visa pilot; design partners include Standard Chartered, Visa and Mastercard (The Block) |
-| Rayls Public Chain | USDr | Yes, 100% of polls | My testnet payments 2.05 s | 0.001008 USDr, the same in every payment I saw (1 mainnet transfer, 24 testnet payments) | Yes, 1 of 1 | USDr is the native gas token, built into the chain; no USDC-style role functions to read | Mainnet since 30 Apr 2026 (Rayls docs) |
+| Rayls Public Chain | USDr | Yes, 100% of polls | My testnet payments 2.05 s | 0.001008 USDr, the same in every payment I saw (1 sampled mainnet transfer, 24 testnet payments) | Yes, 1 of 1 | USDr is the native gas token, built into the chain; no USDC-style role functions to read | Mainnet since 30 Apr 2026 (Rayls docs) |
 | Rayls Private Network and Sovereign (not measured) | Gasless (docs) | n/a | n/a | n/a | Private Network membership is permissioned; with Enygma on Sovereign, members see proofs, not contents; Enygma shields from the public, not from the designated auditor (docs) | The operator can freeze a participant; a token can be frozen per chain (docs) | See "Where Rayls fits" |
 | Canton (not measured) | n/a | n/a | n/a | n/a | Each party sees only its own part of a transaction (Canton docs) | n/a | Visa pilot; HSBC simulated tokenised deposit pilot (FF News); Societe Generale EURCV and USDCV planned (Cointelegraph) |
 
@@ -62,7 +62,7 @@ If the counterparty bank already holds JPM Coin, Ethereum and Base are where tha
 
 Rayls has a Public Chain, Sovereign chains and Private Networks, and Enygma for privacy.
 
-The Rayls Public Chain is a public chain, live on mainnet since 30 April 2026, with gas paid in USDr, which the docs describe as "pegged 1:1 to the US dollar and backed by USDC bridged from Ethereum". In my runs its finalized block was the newest block in every one of 21,472 polls, and a simple transfer cost 0.001008 USDr (21,000 gas at 48 gwei) in the 1 mainnet transfer and all 24 testnet payments I saw. Like the other public chains, it shows sender, receiver and amount.
+The Rayls Public Chain is a public chain, live on mainnet since 30 April 2026, with gas paid in USDr, which the docs describe as "pegged 1:1 to the US dollar and backed by USDC bridged from Ethereum". In my runs its finalized block was the newest block in every one of 21,472 polls, and a simple transfer cost 0.001008 USDr (21,000 gas at 48 gwei) in the 1 mainnet transfer I sampled and in all 24 of my testnet payments. Like the other public chains, it shows sender, receiver and amount.
 
 For flows that must stay confidential, Rayls has Sovereign chains and Private Networks. A Sovereign chain is "operated by a single institution", Private Network membership is permissioned with rules "set by the participating institutions", and both are gasless according to the docs. For Enygma on Rayls Sovereign, the docs say proofs are visible to members but "the contents are not". The operator of a Private Network can freeze a participant, which then "can't exchange messages, tokens or Enygma transfers with other participants".
 
@@ -80,7 +80,7 @@ The public control send of 0.05 USDr ([tx](https://testnet-explorer.rayls.com/tx
 
 ## What a year of payments would cost (estimate)
 
-This is an estimate, not a quote. Take a bank that sends 10,000 stablecoin payments a day for a year (3,650,000 payments) and multiply by the median network fee I measured:
+This is an estimate, not a quote. Take a bank that sends 10,000 stablecoin payments a day for a year (3,650,000 payments) and multiply by the median network fee I measured, before rounding (Base $0.0004536, Solana $0.0004616, Ethereum $0.011731, p95 $0.1693067; the others as listed above):
 
 | Chain | Network fees per year at the measured median |
 |---|---|
@@ -89,7 +89,7 @@ This is an estimate, not a quote. Take a bank that sends 10,000 stablecoin payme
 | Base | $1,655.64 |
 | Solana | $1,684.84 |
 | Arc | $2,299.50 |
-| Rayls Public Chain | 3,679.20 USDr (1 mainnet transfer and 24 testnet payments, same fee; USDr is pegged 1:1 to the US dollar, per the docs) |
+| Rayls Public Chain | 3,679.20 USDr (1 sampled mainnet transfer and 24 testnet payments, same fee; USDr is pegged 1:1 to the US dollar, per the docs) |
 | Ethereum | $42,818.15 (at the p95 fee: $617,969) |
 | Rayls Private Network | Gasless (docs) |
 
@@ -125,7 +125,7 @@ For USDC on Ethereum, Base, Arc, Solana and Stellar, and for every Tempo token I
 
 ### Where does Rayls fit for bank-to-bank stablecoin payments?
 
-Rayls fits when banks want confidential payments with a designated auditor: Private Networks for members, Sovereign chains for each institution and Enygma for privacy. Its Public Chain gives public settlement in USDr, with the same fee, 0.001008 USDr, in the 1 mainnet transfer and 24 testnet payments I saw, and a finalized block that was always the newest block in my runs.
+Rayls fits when banks want confidential payments with a designated auditor: Private Networks for members, Sovereign chains for each institution and Enygma for privacy. Its Public Chain gives public settlement in USDr, with the same fee, 0.001008 USDr, in the 1 mainnet transfer I sampled and my 24 testnet payments, and a finalized block that was always the newest block in my runs.
 
 ## Glossary
 
@@ -154,7 +154,7 @@ The plan said one run per hour from a schedule at minute 17. That schedule did n
 
 ## Proof that the plan came first
 
-[PLAN.md](PLAN.md) was written on 16 December 2026 before any run. Its SHA-256 is `7059a5bc5c0e5990bc8f1b3eadfc14763c6812c10e54523bf5277dd2baa4c13c`, written in the data field of [this Rayls testnet transaction](https://testnet-explorer.rayls.com/tx/0x96bbd53433b9d5db4fc2b5a88cd65a03a97a3260bd97b74decafee325418243b) (block 28,762,953, 08:04:04 UTC). The record is in [anchor/](anchor/).
+[PLAN.md](PLAN.md) was written on 16 December 2026 before any run. Its SHA-256 is `7059a5bc5c0e5990bc8f1b3eadfc14763c6812c10e54523bf5277dd2baa4c13c`, written in the data field of [this Rayls testnet transaction](https://testnet-explorer.rayls.com/tx/0x96bbd53433b9d5db4fc2b5a88cd65a03a97a3260bd97b74decafee325418243b) (block 28,762,953, 08:04 UTC). The record is in [anchor/](anchor/).
 
 ## Reproduce the numbers
 
