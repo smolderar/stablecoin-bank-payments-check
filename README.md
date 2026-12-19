@@ -6,6 +6,12 @@ Speed and cost split the public chains. Solana, Arc, Tempo, the Rayls Public Cha
 
 What I did: 24 hourly read-only runs on seven mainnets (16 Dec 2026 10:44 UTC to 17 Dec 2026 10:04 UTC), plus 96 payments of my own on four testnets. The plan was written first and its hash was put on the Rayls testnet before the first run. Every raw file, the scripts and a checker that recomputes every number from my runs are in this repo.
 
+Video walkthrough of this test: https://youtu.be/F3jNxVjv0TA
+
+The same answer on Binance Square: https://www.binance.com/en/square/post/400504043788058
+
+Short version on X: https://x.com/Smolder_AR/status/2134222702848397544
+
 ## Key findings
 
 1. **Is the newest block already final?** On the Rayls Public Chain it was, in all 21,472 polls. On Tempo it was in 99.98% of 21,409 polls, and on Arc in 92.5% of 21,569 polls (never more than 5 blocks behind). Solana's finalized slot was a median of 1 slot (0.215 s) behind the newest. Stellar closed a ledger a median of every 5 seconds (4,306 ledgers), and a closed ledger is final.
@@ -188,6 +194,8 @@ git diff --stat
 - Issuer controls show what the contracts answer. How an issuer uses them was not tested.
 
 ## Sources (read on 16 December 2026 unless noted)
+
+Every source in one list: [SOURCES.md](SOURCES.md)
 
 - Rayls architecture: https://docs.rayls.com/docs/rayls-high-level-architecture?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar
 - How Enygma Public works: https://docs.rayls.com/docs/how-enygma-public-works?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar
